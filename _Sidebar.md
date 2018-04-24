@@ -1,4 +1,4 @@
-[Indicators](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
+[Indicators / ProfitTrailer WIKI](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
 
 Indicator Params
 
