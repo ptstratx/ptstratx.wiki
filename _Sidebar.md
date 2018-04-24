@@ -1,4 +1,4 @@
-[Indicators](https://github.com/ptstratx/ptstratx/wiki/Indicators)
+[Indicators](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
 
 Indicator Params
 
