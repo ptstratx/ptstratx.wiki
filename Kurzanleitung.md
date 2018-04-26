@@ -22,22 +22,13 @@ Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode z
 5 Verschiedene Buy-Indikatoren können miteinander kombiniert werden, um eine perfekte Einkaufsstrategie zu finden. 
 
 
-.                          |  .
-:--- |---:
+.                         |  .
+|:--- |---:|
 In ALL_Buy_Strategy lassen sich die verschiedensten Indikatoren auswählen.
-Derzeit stehen |  ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
+Derzeit stehen <br/><br/> -EMAGAIN  <br/> -EMASPREAD  <br/>-SMAGAIN <br/>-SMASPREAD <br/>-SMACROSS <br/> -EMACROSS<br/>-HIGHBB<br/> -LOWBB<br/>-RSI<br/> -STOCHRSI<br/> -MACD<br/> <br/> zur Verfügung. <br/><br/> Wenn “--” als Strategie ausgewählt ist, <br/>wird die jeweilige Strategie nicht beachtet. | ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
+<br/><br/> Felder: <br/> -ALL_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5. <br/> -ALL_Buy_Value_Limit begrenzt den Bereich des Indikators, z.B.: <br/> -EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False. <br/> -Period_Buy gibt an, anhand welcher Periode der Indikator berechnet wird. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc. <br/> **Bitte beachten:** Mit ProfitTrailer sind nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich. Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
 
 
-* EMAGAIN 
-* EMASPREAD 
-* SMAGAIN 
-* SMASPREAD 
-* SMACROSS
-* EMACROSS
-* HIGHBB
-* LOWBB
-* RSI
-* STOCHRSI
-* MACD
 
-zur Verfügung. 
+
+
