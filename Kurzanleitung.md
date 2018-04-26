@@ -25,7 +25,9 @@ Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode z
 .                          |  .
 :--- |---:
 In ALL_Buy_Strategy lassen sich die verschiedensten Indikatoren auswählen.
-Derzeit stehen 
+Derzeit stehen |  ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
+
+
 * EMAGAIN 
 * EMASPREAD 
 * SMAGAIN 
@@ -38,4 +40,4 @@ Derzeit stehen
 * STOCHRSI
 * MACD
 
-zur Verfügung. |  ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
+zur Verfügung. 
