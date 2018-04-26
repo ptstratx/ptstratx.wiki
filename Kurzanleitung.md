@@ -22,6 +22,20 @@ Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode z
 5 Verschiedene Buy-Indikatoren können miteinander kombiniert werden, um eine perfekte Einkaufsstrategie zu finden. 
 
 
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-![](https://github.com/ptstratx/ptstratx/blob/master/images/backtest.jpg)  |  ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
+.                          |  .
+:--- |---:
+In ALL_Buy_Strategy lassen sich die verschiedensten Indikatoren auswählen.
+Derzeit stehen 
+* EMAGAIN 
+* EMASPREAD 
+* SMAGAIN 
+* SMASPREAD 
+* SMACROSS
+* EMACROSS
+* HIGHBB
+* LOWBB
+* RSI
+* STOCHRSI
+* MACD
+
+zur Verfügung. |  ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
