@@ -16,19 +16,54 @@ Für bestmögliche Ergebnisse muss man die Candle Periode des Charts auf 1,3 ode
 Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode zu wählen, z.B. 30 min oder 1h, die ersten Einstellungen zu testen und dann die Periode wie oben beschrieben auf 1, 3 oder 5 min zu reduzieren und die Einstellungen zu verfeinern. 
 
 
+<br/>
+In ALL_Buy_Strategy lassen sich die verschiedensten Indikatoren auswählen.
+Derzeit stehen
+
+
 ***
 **Kaufstrategien**
 
 5 Verschiedene Buy-Indikatoren können miteinander kombiniert werden, um eine perfekte Einkaufsstrategie zu finden. 
+<br/>Derzeit stehen folgende Strategien zur Verfügung:
+<p>
+
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg" align="right" height="600" width="480">
+
+* EMAGAIN
+* EMASPREAD
+* SMAGAIN
+* SMASPREAD
+* SMACROSS
+* EMACROSS
+* HIGHBB
+* LOWBB
+* RSI
+* STOCHRSI
+* MACD
 
 
-.                         |  .
-|:--- |---:|
-In ALL_Buy_Strategy lassen sich die verschiedensten Indikatoren auswählen.
-Derzeit stehen <br/><br/> -EMAGAIN  <br/> -EMASPREAD  <br/>-SMAGAIN <br/>-SMASPREAD <br/>-SMACROSS <br/> -EMACROSS<br/>-HIGHBB<br/> -LOWBB<br/>-RSI<br/> -STOCHRSI<br/> -MACD<br/> <br/> zur Verfügung. <br/><br/> Wenn “--” als Strategie ausgewählt ist, <br/>wird die jeweilige Strategie nicht beachtet. | ![](https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg)
-<br/><br/> Felder: <br/> -ALL_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5. <br/> -ALL_Buy_Value_Limit begrenzt den Bereich des Indikators, z.B.: <br/> -EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False. <br/> -Period_Buy gibt an, anhand welcher Periode der Indikator berechnet wird. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc. <br/> **Bitte beachten:** Mit ProfitTrailer sind nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich. Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
+Wenn “--” als Strategie ausgewählt ist, wird die jeweilige Strategie nicht beachtet.
+
+Felder:
+* ALL_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5.
+
+* ALL_Buy_Value_Limit begrenzt den Bereich des Indikators, z.B.:
+
+  EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False.
+
+* Period_Buy gibt an, anhand welcher Periode der 
+Indikator berechnet wird. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc.
+
+**Bitte beachten:**
+Mit ProfitTrailer sind nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich.
+Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
 
 
+**Hinweise:**
+* MACD ist „true“ wenn MACD_fast die MACD_slow von unten kreuzt und bleib solange „true“ bis die MACD_fast die MACD_slow von oben kreuzt. MACD beachtet derzeit weder das buy_value oder das limit_value.
+* StochRSI ist „true“ wenn k, d kreuzt und k sich vom Wert unter dem eingestellten Buyvalue befindet. Das limit_value  ist derzeit ohne Funktion.
+* Beim MACD und StochRSI warten wir auf die endgültige PT2 Implementierung und werden das dann versuchen entsprechend der PT2 Funktionsweise nachzubauen.
 
 
-
+<p>
