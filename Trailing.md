@@ -1,7 +1,7 @@
 
 
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/TrailWiki.JPG" align="right" height="150" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/TrailingWiki.png" align="right" height="150" width="350">
 <br/>
 The trailing is equal to the Profit Trailer 2 implemented, but based on the information from Tradingview does not work the same as the PT with live data.
 
