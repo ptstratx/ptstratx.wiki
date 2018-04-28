@@ -20,7 +20,7 @@
 ### HowTo´s
 * [Kurzanleitung / Deutsch](https://github.com/ptstratx/ptstratx/wiki/Kurzanleitung)
 ### Addon´s
-* [PTStratX Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/Version-Changelog)
+* [PTStratX Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Oscillator-Addon)
 ### Changelog & RoadMap
 * [Version Changelog](https://github.com/ptstratx/ptstratx/wiki/Version-Changelog)
 * [RoadMap](https://github.com/ptstratx/ptstratx/wiki/RoadMap)
