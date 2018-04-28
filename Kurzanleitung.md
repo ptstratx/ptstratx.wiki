@@ -15,6 +15,7 @@ Für bestmögliche Ergebnisse muss man die Candle Periode des Charts auf 1,3 ode
 
 Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode zu wählen, z.B. 30 min oder 1h, die ersten Einstellungen zu testen und dann die Periode wie oben beschrieben auf 1, 3 oder 5 min zu reduzieren und die Einstellungen zu verfeinern. 
 
+
 ***
 **Kaufstrategien**
 
@@ -154,6 +155,11 @@ Das Plotten bezeichnet die Visualisierung der unterschiedlichen Indikatoren auf 
 * 12 	= Anzeige Buy-Indikatoren als Buchstaben (es werden in allen Bereichen die BUY-Indikatoren, welche „True“ sind, in den Chart geschrieben) So kann viel besser erkannt und eingestellt werden, wenn an einem guten Entry Point ein Indikator fehlt.
 
 Die grünen Buchstaben stellen die Buy-Indikatoren und die orangenen Buchstaben die DCA-Buy-Indikatoren dar. 
+
+***
+
+Wir empfehlen zusätzlich unsere Chrome Extension "PTStratX - Share Settings", dieses erleichtert das Teilen von Settings ungemein.
+https://chrome.google.com/webstore/detail/ptstratx-share-settings/kakgppgfnajffmjblicjelmojfafegof
 
 Bekannte Probleme
 Wenn Ihr irgendein seltsames Verhalten des Scriptes feststellt, liegt das häufig an Tradingview.
