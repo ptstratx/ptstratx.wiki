@@ -22,5 +22,5 @@
 ### Addon´s
 * [PTStratX Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Oscillator-Addon)
 ### Changelog & RoadMap
-* [Version Changelog](https://github.com/ptstratx/ptstratx/wiki/Version-Changelog)
+* [Version Changelog](https://github.com/ptstratx/ptstratx/wiki/Changelog)
 * [RoadMap](https://github.com/ptstratx/ptstratx/wiki/RoadMap)
