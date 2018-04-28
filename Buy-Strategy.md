@@ -1,1 +1,1 @@
-[](ptstratx / images / BuyWiki.JPG )
+![kj](ptstratx / images / BuyWiki.JPG )
