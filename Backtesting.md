@@ -1,4 +1,4 @@
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/BacktestWiki.JPG" align="right" height="200" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/BacktestWiki.png" align="right" height="200" width="350">
 
 <br/>
 The backtest period is the period in which PTStratX tests and calculates the strategy.
