@@ -1,7 +1,5 @@
 <br/>
 
-# Welcome to the PTStratX Wiki
-
 
 
 We would like to introduce you to the basic functions of our Tradingview indicator script for getting started in PTStratX.
