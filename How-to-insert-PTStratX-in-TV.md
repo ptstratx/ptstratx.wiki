@@ -24,6 +24,9 @@ Select PTStratX Trial * (DEMO) or the Full Version (Registered Users) and PTStra
 
 This can take some time, depending on the workload.
 
+<br/>
+
 Enjoy PTStratX!
 
+<br/>
 Trial is limited usage on BTC / USD, 2 days at 30min period.
