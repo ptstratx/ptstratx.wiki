@@ -1,7 +1,9 @@
+<br/>
 Up to 5 indicators with freely adjustable value and limit value values ​​can be used in one buy strategy.
 
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/BuyWiki.JPG" align="right" height="500" width="350">
+<br/>
 
 * EMAGAIN
 * EMASPREAD
