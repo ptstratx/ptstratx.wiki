@@ -24,9 +24,6 @@ fields:
 
   EMAGAIN -0.5 / -1.5 is only true if the gain is in the range of -0.5 - -1.5. Below or above this is the indicator False.
 
-* Period_Buy indicates by which period the
-Indicator is calculated. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc.
-
 **Please note:**
 With ProfitTrailer, only certain periods specified by the respective stock exchange are possible.
 Even with Tradingview only certain predefined periods are possible.
