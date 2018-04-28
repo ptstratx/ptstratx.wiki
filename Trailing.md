@@ -1,5 +1,5 @@
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/TrailWiki.JPG" align="right" height="300" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/TrailWiki.JPG" align="right" height="150" width="350">
 
 Up to 3 indicators with freely adjustable value ​​can be used in one Sell strategy.
 
