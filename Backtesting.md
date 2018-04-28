@@ -1,9 +1,9 @@
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/BacktestWiki.JPG" align="right" height="250" width="350">
 
 
-The parameterization of PTStratx indicators works just like you are used to in charting. 
+The backtest period is the period in which PTStratX tests and calculates the strategy.
 
-If it is not clear how the indicators of the Profittrailer and PTStratX work and have to be adjusted, you can get more information about the indicators and the parameters in the [Wiki](https://wiki.profittrailer.com/doku.php?id=indicators.properties) of the Profittrailer 2.
+Depending on the version, 7 - 14 days can be tested on Tradingview. The larger the resolution of Candles 3m, 5m, 30, 1h, 1d are set, the further the historical period will be displayed.
 
 <br/>
 
