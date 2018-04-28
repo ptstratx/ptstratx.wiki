@@ -13,3 +13,15 @@ Go on Indicators in an TradingView chart
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/how2_2.PNG" align="middle" height="350" width="700">
 
 Search for PTStratX or take the Invite only link
+
+<br/>
+
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/how2_3.PNG" align="middle" height="350" width="700">
+
+Select PTStratX Trial * (DEMO) or the Full Version (Registered Users) and PTStratX will be added to the chart and compiled.
+
+This can take some time, depending on the workload.
+
+Enjoy PTStratX!
+
+* Limited usage on BTC / USD, 2 days at 30min period.
