@@ -12,6 +12,8 @@ Go on Indicators in an TradingView chart
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/how2_2.PNG" align="middle" height="350" width="700">
 
+<BR/>
+
 Search for PTStratX or take the Invite only link
 
 <br/>
