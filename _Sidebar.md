@@ -8,7 +8,6 @@
 * [Trailing](https://github.com/ptstratx/ptstratx/wiki/Trailing)
 ### Indikator
 * [Parameter](https://github.com/ptstratx/ptstratx/wiki/Indikator-Parameter)
-* [Indicators / ProfitTrailer WIKI](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
 ### Backtest & Plotting
 * [Backtest](https://github.com/ptstratx/ptstratx/wiki/Backtesting)
 * [Plotting](https://github.com/ptstratx/ptstratx/wiki/Plotting)
