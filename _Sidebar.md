@@ -20,7 +20,7 @@
 ### HowTo´s
 * Introduction´s
 
-<TAB> * Kurzanleitung (Deutsch)
+<TAB/> * Kurzanleitung (Deutsch)
 
 ### Changelog & RoadMap
 * [Version Changelog](https://github.com/ptstratx/ptstratx/wiki/Version-Changelog)
