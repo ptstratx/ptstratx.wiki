@@ -18,6 +18,8 @@ Up to 3 indicators with freely adjustable value and limit value values ​​can
 
 If "--" is selected as a strategy, the respective strategy is ignored.
 
+Anderson values ​​are always active and are used to calculate DCa levels as in PT2. Only if Anderson is selected as a single indicator does it have a unique selling proposition.
+
 fields:
 * ALL_DCA_buy_Value sets the value of the selected indicator on which to trigger, e.g. EMAGAIN -0.5.
 
@@ -55,6 +57,8 @@ Es können bis zu 5 Indikatoren mit frei einstellbaren Value und Limit-Value wer
 * ANDERSON
 
 Wenn “--” als Strategie ausgewählt ist, wird die jeweilige Strategie nicht beachtet.
+
+Anderson value sind immer aktiv und werden dazu verwendet die DCa Stufen zu berechnen wie im PT2. Nur wenn, Anderson als einzelner Indikator ausgewählt wird, hat er ein Alleinstellungsmerkmal.
 
 Felder:
 * ALL_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5.
