@@ -32,6 +32,7 @@ Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode z
 * EMACROSS
 * HIGHBB
 * LOWBB
+* BBWIDTH
 * RSI
 * STOCHRSI
 * MACD
@@ -53,9 +54,7 @@ Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
 
 
 **Hinweise:**
-* MACD ist „true“ wenn MACD_fast die MACD_slow von unten kreuzt und bleib solange „true“ bis die MACD_fast die MACD_slow von oben kreuzt. MACD beachtet derzeit weder das buy_value oder das limit_value.
-* StochRSI ist „true“ wenn k, d kreuzt und k sich vom Wert unter dem eingestellten Buyvalue befindet. Das limit_value  ist derzeit ohne Funktion.
-* Beim MACD und StochRSI warten wir auf die endgültige PT2 Implementierung und werden das dann versuchen entsprechend der PT2 Funktionsweise nachzubauen.
+* Beim StochRSI warten wir auf die endgültige PT2 Implementierung und werden das dann versuchen entsprechend der PT2 Funktionsweise nachzubauen.
 
 ***
 
@@ -76,17 +75,15 @@ Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend.
 
 **DCA Strategie**
 
-Bis zu 3 Indikatoren können für DCA kombiniert werden, wobei DCA Anderson in der aktuellen Version automatisch immer einer der 3 möglichen Indikatoren ist. 
+Bis zu 3 Indikatoren können für DCA kombiniert werden, DCA Anderson ist darüber hinaus immer aktiv, sobald eine DCA Buystrat ausgewählt wurde.
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCAWiki.png" align="right" height="500" width="400">
 
 * Will man die DCA Stufen bei unterschiedlichen Drops auslösen lassen, muss man bei den DCA_Buy_Trigger unterschiedliche Werte eintragen.  
 * Wenn man immer auf demselben Drop auslösen möchte, muss man bei allen DCA Anderson-Stufen denselben Wert eingeben.
-* Wenn man Anderson abschalten möchte, dann setzt man einfach DCA_Buy_Trigger1 auf einen sehr hohen Wert, z.B. -99.
+* Wenn man Anderson abschalten möchte, dann setzt man einfach die DCA_Buy_Trigger auf 0.
 
 Die beiden zusätzlichen Indikatoren werden genau wie die Buy-Indikatoren verwendet und hier nicht weiter beschrieben. Siehe oben.
-
-**Hinweis:** DCA funktioniert aktuell nur, wenn ihr die Order Size auf 1 Contract eingestellt ist (ist die default einstellung), dies wird in einem künftigen Script Update behoben
 
 <br/><br/><br/><br/><br/><br/><br/>
 
@@ -108,7 +105,6 @@ DEFAULT_Sell_Strategy A
 Felder:
 * DEFAULT_Sell_Stratgey beschreibt den Indikator
 * DEFAULT_Sell_Value den Wert, auf dem getriggert wird
-* Period_Sell den Zeitbereich, aus dem der Sell-Indikator seine Daten bezieht
 
 Stop_Loss_Value gibt den Drop an in % an, bei dem sofort verkauft wird.
 Zudem triggert Stop_Loss von den anderen Verkaufsstragien unabhängig davon ob sie true oder false sind. Stop_loss kann deaktivert werden, wenn man den Stop_Loss_Value auf 0 setzt.
@@ -142,17 +138,18 @@ Hier wird der Zeitbereich des Charts bestimmt, welcher von der Strategie zur Aus
 
 Das Plotten bezeichnet die Visualisierung der unterschiedlichen Indikatoren auf ihr Verhalten. Sie werden im Chart markiert, wenn sie „True“ sind.
 
-* 1-5  	= 5 Buy-Indikatoren
+* 2	= grübe Markierung im Chart, wenn alle verwendeten Buy-Indikatoren „True“ sind
 
-* 6	= Gelbe Markierung im Chart, wenn alle verwendeten Buy-Indikatoren „True“ sind
+* 3	= grüne Markierung im Chart mit Pfeilen, wenn alle verwendeten Buy-Indikatoren „True“ sind
 
-* 7 = Orange Markierung im Chart, wenn alle verwendeten DCA-Indikatoren „True“ sind
+* 4-8  	= 5 Buy-Indikatoren
 
-* 8-10 	= 3 DCA-Indikatoren
+* 9 = Orange Markierung im Chart, wenn alle verwendeten DCA-Indikatoren „True“ sind
 
-* 11 	= Anzeige Buy-Indikatoren als Balken
+* 10-12 = 3 DCA-Indikatoren
 
-* 12 	= Anzeige Buy-Indikatoren als Buchstaben (es werden in allen Bereichen die BUY-Indikatoren, welche „True“ sind, in den Chart geschrieben) So kann viel besser erkannt und eingestellt werden, wenn an einem guten Entry Point ein Indikator fehlt.
+* 13 = rote Markierung im Chart, wenn alle verwendeten Sell-Indikatoren „True“ sind
+
 
 Die grünen Buchstaben stellen die Buy-Indikatoren und die orangenen Buchstaben die DCA-Buy-Indikatoren dar. 
 
