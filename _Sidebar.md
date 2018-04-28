@@ -16,3 +16,6 @@
 * [Plotting](https://github.com/ptstratx/ptstratx/wiki/Plotting)
 ### Debug
 * [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
+
+### Changelog & Roadmap
+* [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
