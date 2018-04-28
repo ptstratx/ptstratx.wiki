@@ -21,9 +21,9 @@ If "--" is selected as a strategy, the respective strategy is ignored.
 Anderson values ​​are always active and are used to calculate DCa levels as in PT2. Only if Anderson is selected as a single indicator does it have a unique selling proposition.
 
 fields:
-* ALL_DCA_buy_Value sets the value of the selected indicator on which to trigger, e.g. EMAGAIN -0.5.
+* Default_DCA_buy_Value sets the value of the selected indicator on which to trigger, e.g. EMAGAIN -0.5.
 
-* ALL_Buy_Value_Limit limits the range of the indicator, for example:
+* Default_DCA_buy_Value_Limit limits the range of the indicator, for example:
 
   EMAGAIN -0.5 / -1.5 is only true if the gain is in the range of -0.5 - -1.5. Below or above this is the indicator False.
 
@@ -61,9 +61,9 @@ Wenn “--” als Strategie ausgewählt ist, wird die jeweilige Strategie nicht 
 Anderson value sind immer aktiv und werden dazu verwendet die DCa Stufen zu berechnen wie im PT2. Nur wenn, Anderson als einzelner Indikator ausgewählt wird, hat er ein Alleinstellungsmerkmal.
 
 Felder:
-* ALL_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5.
+* Default_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5.
 
-* ALL_Buy_Value_Limit begrenzt den Bereich des Indikators, z.B.:
+* Default_Buy_Value_Limit begrenzt den Bereich des Indikators, z.B.:
 
   EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False.
 
