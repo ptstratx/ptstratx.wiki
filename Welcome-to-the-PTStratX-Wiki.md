@@ -1,6 +1,6 @@
 <br/>
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/homewiki.JPG" align="center" height="500" width="600">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/homewiki.JPG" align="center" height="300" width="700">
 
 
 We would like to introduce you to the basic functions of our Tradingview indicator script for getting started in PTStratX.
