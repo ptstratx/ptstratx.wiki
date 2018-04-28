@@ -37,7 +37,7 @@ Even with Tradingview only certain predefined periods are possible.
 ***
 
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg" align="right" height="600" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/buyindis.jpg" align="right" height="500" width="350">
 
 Es können bis zu 5 Indikatoren mit frei einstellbaren Value und Limit-Value werten in einer Buy strategie verwendet werden.
 
