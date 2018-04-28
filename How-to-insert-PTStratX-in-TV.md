@@ -24,4 +24,4 @@ This can take some time, depending on the workload.
 
 Enjoy PTStratX!
 
-* Limited usage on BTC / USD, 2 days at 30min period.
+Trial is limited usage on BTC / USD, 2 days at 30min period.
