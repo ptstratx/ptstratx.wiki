@@ -45,8 +45,6 @@ Felder:
 
   EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False.
 
-* Period_Buy gibt an, anhand welcher Periode der 
-Indikator berechnet wird. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc.
 
 **Bitte beachten:**
 Mit ProfitTrailer sind nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich.
