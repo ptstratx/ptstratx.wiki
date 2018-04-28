@@ -1,1 +1,0 @@
-Trial is limited usage on BTC / USD, 2 days at 30min period.
