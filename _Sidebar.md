@@ -13,4 +13,4 @@
 * [Backtest](https://github.com/ptstratx/ptstratx/wiki/Backtesting)
 * [Plotting](https://github.com/ptstratx/ptstratx/wiki/Plotting)
 ### Debug
-* Seting Debug Mode
+* [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
