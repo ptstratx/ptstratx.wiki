@@ -18,10 +18,7 @@
 ### Debug
 * [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
 ### HowTo´s
-* Introduction´s
-
-<TAB/> * Kurzanleitung (Deutsch)
-
+* [Kurzanleitung](https://github.com/ptstratx/ptstratx/wiki/Kurzanleitung)
 ### Changelog & RoadMap
 * [Version Changelog](https://github.com/ptstratx/ptstratx/wiki/Version-Changelog)
 * [RoadMap](https://github.com/ptstratx/ptstratx/wiki/RoadMap)
