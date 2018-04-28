@@ -4,7 +4,7 @@
 * [Buy](https://github.com/ptstratx/ptstratx/wiki/Buy-Strategy)
 * [DCA Buy](https://github.com/ptstratx/ptstratx/wiki/DCA-Buy-Strategy)
 * [Sell](https://github.com/ptstratx/ptstratx/wiki/Sell-Strategy)
-* [Trailing](https://github.com/ptstratx/ptstratx/wiki/Trailing)### Indikator
+* [Trailing](https://github.com/ptstratx/ptstratx/wiki/Trailing)
 * [Parameter](https://github.com/ptstratx/ptstratx/wiki/Indikator-Parameter)
 ### Indikator
 * [Parameter](https://github.com/ptstratx/ptstratx/wiki/Indikator-Parameter)
