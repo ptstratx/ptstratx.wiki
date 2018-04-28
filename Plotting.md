@@ -1,9 +1,7 @@
+
+This area sets which visual features and representations are displayed in the active chart. They are self-explanatory
+
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/PlotWiki.JPG" align="right" height="400" width="350">
-
-
-The backtest period is the period in which PTStratX tests and calculates the strategy.
-
-Depending on the version, 7 - 14 days can be tested on Tradingview. The larger the resolution of Candles 3m, 5m, 30, 1h, 1d are set, the further the historical period will be displayed.
 
 <br/>
 
