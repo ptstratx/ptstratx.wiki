@@ -1,1 +1,1 @@
-![kj](ptstratx / images / BuyWiki.JPG )
+![dfg](https://github.com/ptstratx/ptstratx/blob/master/images/BuyWiki.JPG)
