@@ -33,7 +33,7 @@ Indicator is calculated. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc.
 With ProfitTrailer, only certain periods specified by the respective stock exchange are possible.
 Even with Tradingview only certain predefined periods are possible.
 
-
+<br/>
 
 ***
 
