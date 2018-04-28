@@ -1,8 +1,20 @@
 ## English
 
-## Deutsch
+# Buy & Sell Strategy
+* Buy
+* DCA Buy
+* Sell
+* Trailing
 
-[Indicators / ProfitTrailer WIKI](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
+# Indikator
+* Parameter
+* [Indicators / ProfitTrailer WIKI](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
+
+# Backtest & Plotting
+* Backtest
+* Plotting
+
+## Deutsch
 
 Indicator Params
 
@@ -13,3 +25,5 @@ DCA strategies
 Sell strategies
 
 Plotting
+
+[Indicators / ProfitTrailer WIKI](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
