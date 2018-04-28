@@ -29,4 +29,4 @@ This can take some time, depending on the workload.
 Enjoy PTStratX!
 
 <br/>
-Trial is limited usage on BTC / USD, 2 days at 30min period.
+Trial is limited usage on BTC / USD, chart timeframe 10-12 April at 30min chart period.
