@@ -1,7 +1,7 @@
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki.JPG" align="right" height="300" width="350">
 
-Up to 3 indicators with freely adjustable value and limit value values ​​can be used in one Sell strategy.
+Up to 3 indicators with freely adjustable value ​​can be used in one Sell strategy.
 
 * EMAGAIN
 * EMASPREAD
@@ -18,9 +18,9 @@ Up to 3 indicators with freely adjustable value and limit value values ​​can
 If "--" is selected as a strategy, the respective strategy is ignored.
 
 fields:
-* ALL_Sell_Value sets the value of the selected indicator on which to trigger, e.g. HIGHBB 20.
+* Default_Sell_Value sets the value of the selected indicator on which to trigger, e.g. HIGHBB 20.
 
-* ALL_Sell_Value_Limit limits the range of the indicator, for example:
+for example:
 
   HIGHBB 20 is only true if the price is lower HIGHBB 20. Above this indicator is false.
 
