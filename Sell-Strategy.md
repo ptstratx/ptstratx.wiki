@@ -1,7 +1,7 @@
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki.JPG" align="right" height="300" width="350">
 
-Up to 5 indicators with freely adjustable value and limit value values ​​can be used in one buy strategy.
+Up to 3 indicators with freely adjustable value and limit value values ​​can be used in one buy strategy.
 
 * EMAGAIN
 * EMASPREAD
@@ -38,7 +38,7 @@ Even with Tradingview only certain predefined periods are possible.
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki.JPG" align="right" height="300" width="350">
 
-Es können bis zu 5 Indikatoren mit frei einstellbaren Value und Limit-Value werten in einer Buy strategie verwendet werden.
+Es können bis zu 3 Indikatoren mit frei einstellbaren Value und Limit-Value werten in einer Buy strategie verwendet werden.
 
 * EMAGAIN
 * EMASPREAD
