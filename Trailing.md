@@ -3,26 +3,9 @@ Up to 3 indicators with freely adjustable value ​​can be used in one Sell st
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/TrailWiki.JPG" align="right" height="150" width="350">
 
-* EMAGAIN
-* EMASPREAD
-* SMAGAIN
-* SMASPREAD
-* SMACROSS
-* EMACROSS
-* HIGHBB
-* LOWBB
-* RSI
-* STOCHRSI
-* MACD
+The trailing is equal to the Profit Trailer 2 implemented, but based on the information from Tradingview does not work the same as the PT with live data.
 
-If "--" is selected as a strategy, the respective strategy is ignored.
-
-fields:
-* Default_Sell_Value sets the value of the selected indicator on which to trigger, e.g. HIGHBB 20.
-
-for example:
-
-  HIGHBB 20 is only true if the price is lower HIGHBB 20. Above this indicator is false.
+This best result is obtained in the 1min, 3min and 5min charts
 
 **Please note:**
 With ProfitTrailer, only certain periods specified by the respective stock exchange are possible.
