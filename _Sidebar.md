@@ -1,7 +1,7 @@
 # PTStratX Wiki
 
 ### HowTo´s
-* [Buy full version](https://github.com/ptstratx/ptstratx/wiki/How-can-I-buy-the-Full-version-of-PTStratX%3F)
+* [Buy PTStratX](https://github.com/ptstratx/ptstratx/wiki/How-can-I-buy-the-Full-version-of-PTStratX%3F)
 * [PTStratX on TV](https://github.com/ptstratx/ptstratx/wiki/How-to-insert-PTStratX-on-TV)
 
 ### Buy & Sell Strategy
