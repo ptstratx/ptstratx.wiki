@@ -3,8 +3,6 @@
 
 Up to 5 indicators with freely adjustable value and limit value values ​​can be used in one buy strategy.
 
-Es können bis zu 5 Indikatoren mit frei einstellbaren Value und Limit-Value werten in einer Buy strategie verwendet werden.
-
 * EMAGAIN
 * EMASPREAD
 * SMAGAIN
