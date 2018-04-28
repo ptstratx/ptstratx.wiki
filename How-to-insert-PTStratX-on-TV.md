@@ -26,6 +26,9 @@ This can take some time, depending on the workload.
 
 <br/>
 
+Next you should install the PTStratX Chrome extension, which makes sharing settings much easier.
+https://chrome.google.com/webstore/detail/ptstratx-share-settings/kakgppgfnajffmjblicjelmojfafegof
+
 Enjoy PTStratX!
 
 <br/>
