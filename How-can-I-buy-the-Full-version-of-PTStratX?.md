@@ -6,8 +6,9 @@ After confirmation of the payment, we will release you immediately but at the la
 
 Information and assistance are also available in our telegram groups
 
-[English (Telegram)](https://github.com/ptstratx/ptstratx/raw/master/docs/PTStratX_Tutorial_en.pdf)
-[German (Telegram)](https://t.me/joinchat/F0Zt6w_pgIWJHb0NsfCFZA) ->
+[English (Telegram)](https://t.me/joinchat/E0sioVFomfOEJbRUK6gA_A)
+
+[German (Telegram)](https://t.me/joinchat/F0Zt6w_pgIWJHb0NsfCFZA)
 
 Thank you for your interest and your trust.
 
