@@ -14,11 +14,12 @@ Up to 3 indicators with freely adjustable value and limit value values ​​can
 * RSI
 * STOCHRSI
 * MACD
+* ANDERSON
 
 If "--" is selected as a strategy, the respective strategy is ignored.
 
 fields:
-* ALL_buy_Value sets the value of the selected indicator on which to trigger, e.g. EMAGAIN -0.5.
+* ALL_DCA_buy_Value sets the value of the selected indicator on which to trigger, e.g. EMAGAIN -0.5.
 
 * ALL_Buy_Value_Limit limits the range of the indicator, for example:
 
@@ -51,6 +52,7 @@ Es können bis zu 5 Indikatoren mit frei einstellbaren Value und Limit-Value wer
 * RSI
 * STOCHRSI
 * MACD
+* ANDERSON
 
 Wenn “--” als Strategie ausgewählt ist, wird die jeweilige Strategie nicht beachtet.
 
