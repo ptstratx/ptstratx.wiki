@@ -37,39 +37,3 @@ Even with Tradingview only certain predefined periods are possible.
 <br/>
 
 ***
-
-
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCAWiki.JPG" align="right" height="600" width="350">
-
-Es können bis zu 3 Indikatoren mit frei einstellbaren Value und Limit-Value werten in einer Buy strategie verwendet werden.
-
-* EMAGAIN
-* EMASPREAD
-* SMAGAIN
-* SMASPREAD
-* SMACROSS
-* EMACROSS
-* HIGHBB
-* LOWBB
-* RSI
-* STOCHRSI
-* MACD
-* ANDERSON
-
-Wenn “--” als Strategie ausgewählt ist, wird die jeweilige Strategie nicht beachtet.
-
-Anderson value sind immer aktiv und werden dazu verwendet die DCa Stufen zu berechnen wie im PT2. Nur wenn, Anderson als einzelner Indikator ausgewählt wird, hat er ein Alleinstellungsmerkmal.
-
-Felder:
-* Default_buy_Value setzt den Wert des ausgewählten Indikators, auf welchem getriggert wird, z.B. EMAGAIN -0.5.
-
-* Default_Buy_Value_Limit begrenzt den Bereich des Indikators, z.B.:
-
-  EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False.
-
-* Period_Buy gibt an, anhand welcher Periode der 
-Indikator berechnet wird. EMAGAIN 1h, LOWBB 15min, RSI 1 Week etc.
-
-**Bitte beachten:**
-Mit ProfitTrailer sind nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich.
-Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
