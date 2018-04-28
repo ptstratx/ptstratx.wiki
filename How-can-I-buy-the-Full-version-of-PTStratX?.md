@@ -1,4 +1,4 @@
-If you liked the Trial Version and you would like to purchase the full version, please contact our Telegram Bot [@PTStratx_Bot](@PTStratx_Bot).
+If you liked the Trial Version and you would like to purchase the full version, please contact our Telegram Bot [@PTStratx_Bot](https://web.telegram.org/#/im?p=%40PTStratx_Bot).
 
 He takes her job with pleasure.
 
