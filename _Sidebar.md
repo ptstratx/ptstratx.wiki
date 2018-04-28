@@ -18,4 +18,4 @@
 * [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
 
 ### Changelog & Roadmap
-* [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
+* [Version Changelog](https://github.com/ptstratx/ptstratx/wiki/Version-Changelog)
