@@ -18,9 +18,9 @@ Up to 3 indicators with freely adjustable value and limit value values ​​can
 If "--" is selected as a strategy, the respective strategy is ignored.
 
 fields:
-* ALL_buy_Value sets the value of the selected indicator on which to trigger, e.g. HIGHBB 20.
+* ALL_Sell_Value sets the value of the selected indicator on which to trigger, e.g. HIGHBB 20.
 
-* ALL_Buy_Value_Limit limits the range of the indicator, for example:
+* ALL_Sell_Value_Limit limits the range of the indicator, for example:
 
   HIGHBB 20 is only true if the price is lower HIGHBB 20. Above this indicator is false.
 
