@@ -1,1 +1,1 @@
-Buy English
+Buy English![](ptstratx / images / BuyWiki.JPG )
