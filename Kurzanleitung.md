@@ -156,6 +156,7 @@ Die grünen Buchstaben stellen die Buy-Indikatoren und die orangenen Buchstaben 
 ***
 
 Wir empfehlen zusätzlich unsere Chrome Extension "PTStratX - Share Settings", dieses erleichtert das Teilen von Settings ungemein.
+
 https://chrome.google.com/webstore/detail/ptstratx-share-settings/kakgppgfnajffmjblicjelmojfafegof
 
 Bekannte Probleme
