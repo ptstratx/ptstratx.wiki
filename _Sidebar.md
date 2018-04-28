@@ -1,4 +1,4 @@
-### PTStratX Wiki
+# PTStratX Wiki
 
 ### Buy & Sell Strategy
 * Buy
