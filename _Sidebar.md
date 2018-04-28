@@ -19,6 +19,7 @@
 * [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
 ### HowTo´s
 * Introduction´s
+
 <TAB> * Kurzanleitung (Deutsch)
 
 ### Changelog & RoadMap
