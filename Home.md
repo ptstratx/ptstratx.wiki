@@ -1,5 +1,7 @@
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/homewiki.JPG" align="center" height="300" width="700">
-<br/>
+<br/><br/><br/><br/><br/>
+
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/logo_ptstratx.png" align="right" height="160" width="200">
 
 # Welcome to the PTStratX Wiki
 
