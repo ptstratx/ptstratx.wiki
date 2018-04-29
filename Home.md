@@ -1,4 +1,5 @@
-# PTStratX - Multi Period Tester for Profit Trailer 2
+# PTStratX
+**** Multi Period Tester for Profit Trailer 2
 
 Profit Trailer 2 introduces trading with multiple indicators and indicator settings for Buy, DCA and Sell orders.
 
