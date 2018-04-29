@@ -1,4 +1,6 @@
-# PTStratX Wiki
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/logo_ptstratx.png" align="right" height="160" width="200">
+
+# Wiki
 
 ### Getting Started
 * [PTStratX Trial](https://github.com/ptstratx/ptstratx/wiki/How-can-I-test-PTStratX)
