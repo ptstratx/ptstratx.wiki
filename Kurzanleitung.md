@@ -68,7 +68,10 @@ Wie die einzelnen Parameter einen Indikator ergeben, wird hier nicht weiter besc
 
 Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend. 
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+**Bitte beachten:**
+Die Perioden der Indikatoren sollten immer größer sein als die Chart Periode.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 
 ***
@@ -85,7 +88,7 @@ Bis zu 3 Indikatoren können für DCA kombiniert werden, DCA Anderson ist darüb
 
 Die beiden zusätzlichen Indikatoren werden genau wie die Buy-Indikatoren verwendet und hier nicht weiter beschrieben. Siehe oben.
 
-<br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 
