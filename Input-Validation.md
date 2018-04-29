@@ -1,0 +1,1 @@
+We validate the buy values and buy limit values according to the ProfitTrailer wiki. If they mismatch or don't make sense, you will see it in the chart.
