@@ -1,7 +1,8 @@
 # PTStratX Wiki
 
 ### Getting Started
-* [Acquire PTStratX](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-Full-version-of-PTStratX%3F)
+* [PTStratX Trial](https://github.com/ptstratx/ptstratx/wiki/How-can-I-test-PTStratX)
+* [Acquire PTStratX](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-Full-version-of-PTStratX)
 * [PTStratX on TradingView](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
 
 ### Buy & Sell Strategies
@@ -21,11 +22,13 @@
 
 ### Debugging
 * [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
+* [Input Validation](https://github.com/ptstratx/ptstratx/wiki/Input-Validation)
 
 ### HowTo´s
 * [Kurzanleitung / Deutsch](https://github.com/ptstratx/ptstratx/wiki/Kurzanleitung)
 
 ### Addon´s
+* [PTStratX Chrome Extension](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Chrome-Extension)
 * [PTStratX Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Oscillator-Addon)
 
 ### Changelog & RoadMap
