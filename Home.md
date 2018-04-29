@@ -1,4 +1,4 @@
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/homewiki.JPG" align="center" height="300" width="700">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/homeWiki.png" align="center" height="300" width="700">
 <br/>
 
 # Welcome to the PTStratX Wiki
