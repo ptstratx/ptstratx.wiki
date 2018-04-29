@@ -1,5 +1,4 @@
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/logo_ptstratx.png" align="left" height="160" width="198">
-
+![](https://github.com/ptstratx/ptstratx/blob/master/images/logo_ptstratx.png)
 <br/>
 <br/>
 
