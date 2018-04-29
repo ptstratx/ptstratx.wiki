@@ -7,4 +7,6 @@ If it is not clear how the indicators of the Profittrailer and PTStratX work and
 
 <br/>
 
-***
+**Please note:**
+
+The Periods of the Indicators should always be less or equal than the chart periode
