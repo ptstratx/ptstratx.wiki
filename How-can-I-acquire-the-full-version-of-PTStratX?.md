@@ -8,5 +8,5 @@ After we receive the confirmation of the payment, we will release you immediatel
 
 If you have any questions or problems with the Bot, please contact us on one of the following Telegram groups:
 
-[English (Telegram)](https://t.me/joinchat/E0sioVFomfOEJbRUK6gA_A)
-[German (Telegram)](https://t.me/joinchat/F0Zt6w_pgIWJHb0NsfCFZA)
+* [English (Telegram)](https://t.me/joinchat/E0sioVFomfOEJbRUK6gA_A)
+* [German (Telegram)](https://t.me/joinchat/F0Zt6w_pgIWJHb0NsfCFZA)
