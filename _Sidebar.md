@@ -2,7 +2,7 @@
 
 ### Getting Started
 * [PTStratX Trial](https://github.com/ptstratx/ptstratx/wiki/How-can-I-test-PTStratX)
-* [Acquire PTStratX](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-Full-version-of-PTStratX)
+* [Acquire PTStratX](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-full-version-of-PTStratX)
 * [PTStratX on TradingView](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
 
 ### Buy & Sell Strategies
