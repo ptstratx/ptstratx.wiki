@@ -14,6 +14,7 @@ Up to 5 indicators with freely adjustable value and limit value values ​​can
 * EMACROSS
 * HIGHBB
 * LOWBB
+* BBWIDTH
 * RSI
 * STOCHRSI
 * MACD
