@@ -69,6 +69,9 @@ Another highlight is the possibility to display when the individual purchase str
 
 Please note: For best results, please set the candle period of the chart itself to 1, 3 or 5 min as this allows the best behavior for trailing, buy, DCA and sell and be as close to the results of profit trailer as possible.
 
+## How do I get more information and instructions
+Please choose a section on the right for futher information.
+
 ## Where do I get support
 If you have question or need further information, you find the PTStratX Community on Telegram:
 -	[German](https://t.me/joinchat/F0Zt6w_pgIWJHb0NsfCFZA) (Telegram)
@@ -90,7 +93,3 @@ There is also a free trial version on TradingView with a limited functionality t
 Good luck finding the best strategies
 
 Your PTStratX Team
-
----
-#### DISCLAIMER
-The creators of this script are not financial advisors, and as such, this script is no financial advice. Anything seen or used within this script is here simply for educational purposes and it is up to you to decide what to do with this information and its results. Please do your own research and verify any statements made before deciding to act upon them. Do not commit any of your own resources to any trading or cryptocurrency activities without first verifying the accuracy of the information and know that your decisions are your own.
