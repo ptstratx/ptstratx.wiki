@@ -1,9 +1,36 @@
-v1.0.3
+## v1.0.3
 
-Added:
+### Added:
 - Additional Script in TradingView to plot RSI, MACD, StochRSI in a separate window
-Changed:
+### Changed:
 - MACD indicator: reimplemented calculation for different time periods for better comparison to PT2
 - RSI indicator: reimplemented calculation for different time periods for better comparison to PT2
-- StochRSI: Implemented formular according to PT2 (attention: this differs from the commonly known StochRSI on TV and is not comparible)
-- Debug & Plotting settings: some adjustments & consolitations
+- StochRSI: Implemented formula according to PT2 (attention: this differs from the commonly known StochRSI on TV and is not comparable)
+- Debug & Plotting settings: some adjustments & consolidations
+
+## v1.0.2
+### Added:
+- BBWIDTH strategy
+### Changed:
+- Restricted time period settings per indicator, no longer per strategy (as per PT2)
+- Price Trailing according to PT2 wiki
+- Backtest range starts 01.01.2017
+- DCA Anderson activated automatically for all strategies
+-Improved plotting of indicators
+### Fixed:
+- DCA max_limit = 0 goes through all triggers
+- Fixed inverted emaspread signals
+
+## v1.0.1
+### Added:
+- 3rd sell indicator
+- Loss Buy-Strategy (was accidentally removed)
+- Several more sell strategies
+- Basic input errors will be shown (like wrong limit settings)
+### Changed:
+- Cleaned up settings dialog a little bit
+### Fixed:
+- buy_value_limit = 0 means really no limit
+
+## v1.0.0
+Initial release :-)
