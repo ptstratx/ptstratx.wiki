@@ -3,7 +3,7 @@
 <br/>
 The backtest period is the period in which PTStratX tests and calculates the strategy.
 
-Depending on the version, 7 - 14 days can be tested on Tradingview. The larger the resolution of Candles 3m, 5m, 30, 1h, 1d are set, the further the historical period will be displayed.
+Depending on the version, 7 - 14 days (in 1 Minute Chart) can be tested on Tradingview. The larger the resolution of Candles 3m, 5m, 30, 1h, 1d are set, the further the historical period will be displayed.
 
 <br/>
 
