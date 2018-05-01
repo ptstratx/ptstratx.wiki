@@ -25,5 +25,5 @@ Enjoy PTStratX!
 
 ***
 
-The Trial is limited usage on BTC / USD, chart timeframe 10-12 April at 30min chart period.
+The Trial is limited usage on ADA / BTC, chart timeframe 7-21 April.
 
