@@ -8,6 +8,11 @@
 * [PTStratX Trial](https://github.com/ptstratx/ptstratx/wiki/How-can-I-test-PTStratX)
 * [Acquire PTStratX](How-can-I-acquire-the-full-version-of-PTStratX%3F)
 * [PTStratX on TradingView](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
+* [Trade on Binance](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
+* [Get Profit Trailer](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
+
+
+
 
 ### Buy & Sell Strategies
 * [Buy](https://github.com/ptstratx/ptstratx/wiki/Buy-Strategy)
