@@ -13,6 +13,8 @@
 * [Buy](https://github.com/ptstratx/ptstratx/wiki/Buy-Strategy)
 * [DCA Buy](https://github.com/ptstratx/ptstratx/wiki/DCA-Buy-Strategy)
 * [Sell](https://github.com/ptstratx/ptstratx/wiki/Sell-Strategy)
+* [SOM Parameter]()
+
 
 ### Trailing
 * [Trailing](https://github.com/ptstratx/ptstratx/wiki/Trailing)
