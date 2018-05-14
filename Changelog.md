@@ -1,3 +1,30 @@
+## v1.0.5
+
+### Added:
+- rebuy_timeout and DCA_rebuy_timeout
+- Drop/Rise-Recover Trigger
+- DEFAULT_buy_min/max_change_percentage
+- Stoch Indicator, but not as accurate as our other indicators, we will work on that in the in the following updates
+  (it is as accurate as the many other backtesting scripts)
+- Plotting the average buy price (yellow line)
+- Showing the current profit of the open position (last figure in the data window)
+### Changed:
+- StochRSI indicator: Reimplemented calculation for different time periods for better comparison to PT2
+  (Differences still exist between PT and PTStratX, we are in contact with the PT Team to further investigate)
+- Indicator Periods can be choosen from a dropdown now
+- Minor cosmetic changes in plots and input
+- Range for backtesting allows further customization (minutes and hours added)
+
+## v1.0.4
+
+### Added:
+- Debugging plots for trailing
+### Changed:
+- Fixed and optimized trailing (buy, dca, sell)
+- Minor cosmetic changes in plots and input
+###Fixed:
+- StochRSI sell/buy reversed signal
+
 ## v1.0.3
 
 ### Added:
