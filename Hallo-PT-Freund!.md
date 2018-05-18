@@ -1,6 +1,7 @@
 Hallo, anbei eine kleine Einstiegshilfe in die PT Welt! 
 
 Profit Trailer Wiki: https://wiki.profittrailer.io/doku.php/:en:start
+<br/>
 Profit Trailer Releases: https://github.com/taniman/profit-trailer/releases
 Profit Trailer Lizenz-Bot: @ProfitTrailerAssistantBot
 Profit Trailer 2.0 Demo: https://demo.profittrailer.io/
