@@ -9,7 +9,6 @@
 * [Acquire PTStratX](How-can-I-acquire-the-full-version-of-PTStratX%3F)
 * [PTStratX on TradingView](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
 * [Trade on Binance](https://www.binance.com/?ref=29313875)
-* [Get Profit Trailer](https://github.com/ptstratx/ptstratx/wiki/How-can-I-add-PTStratX-on-TradingView)
 
 
 
