@@ -32,9 +32,3 @@ Enjoy PTStratX!
 
 
 ***
-
-The Trial is limited
-
-Testcoins ONTBTC and TRXETH 
-
-TestDate 05/1/18 - 05/15/18 
