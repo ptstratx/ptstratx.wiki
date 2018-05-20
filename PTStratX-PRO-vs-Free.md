@@ -19,6 +19,8 @@ I'll show you!
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/oszi_pro.PNG)
 
 <br/>
+## All Pro only features (we work on new ones daily)
+<br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_input.png)
 <br/>
