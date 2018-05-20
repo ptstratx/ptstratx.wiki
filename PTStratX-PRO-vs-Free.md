@@ -21,7 +21,9 @@ I'll show you!
 <br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_input.png)
+<br/>
 
+## High accuracy of the indacators calculation
 <br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/BB_pro_vs_free.PNG)
