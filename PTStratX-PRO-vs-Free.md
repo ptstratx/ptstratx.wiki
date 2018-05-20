@@ -6,5 +6,32 @@ I'll show you!
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_indikator.PNG)
 
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/free_indikator_stairs.PNG)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/oszi_free.PNG)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_input.png)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/BB_pro_vs_free.PNG)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/SMA%20free%20vs.%20pro%203.png)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/EMA%20free%20vs%20pro%202.png)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/BB_pro_vs_free.PNG)
 
 
