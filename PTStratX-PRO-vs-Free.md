@@ -36,6 +36,18 @@ I'll show you!
 
 <br/>
 
-![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/BB_pro_vs_free.PNG)
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/test1.PNG)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/test2.PNG)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/test3.PNG)
+
+<br/>
+
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/test4.PNG)
 
 
