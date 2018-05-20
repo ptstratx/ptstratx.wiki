@@ -9,7 +9,9 @@
 Link
 
 <br/>
-see the difference [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
+
+See the difference [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
+
 <br/>
 
 **[@PTStratx_Bot](https://web.telegram.org/#/im?p=%40PTStratx_Bot) (Telegram)**
