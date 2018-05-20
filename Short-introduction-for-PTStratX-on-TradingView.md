@@ -1,4 +1,4 @@
-Here is a short introduction how you addd the PTStratX multi indicator script to your chart:
+**How to add PTStratX multi indicator script to your chart:**
 
 1. Go to [TradingView](https://tradingview.com) and open a chart of your preferred Symbol in TradingView.
 
@@ -16,6 +16,14 @@ The initial compilation of the script can take a while (up to a minute or so), d
 
 ***
 
+**How to change Settings:**
+
+Just press the marked button.
+![](https://github.com/ptstratx/ptstratx/blob/master/images/how2_4.png)
+
+
+***
+
 We have also released some addons, you find the instructions in their sections:
 * [PTStratX Chrome Extension](https://chrome.google.com/webstore/detail/ptstratx-share-settings/kakgppgfnajffmjblicjelmojfafegof): Easily import and export your settings  
 * [PTStratX Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Oscillator-Addon): Visualize the oscillators in a separate TradingView window.
@@ -25,5 +33,8 @@ Enjoy PTStratX!
 
 ***
 
-The Trial is limited usage on ADA / BTC, chart timeframe 7-21 April.
+The Trial is limited
 
+Testcoins ONTBTC and TRXETH 
+
+TestDate 05/1/18 - 05/15/18 
