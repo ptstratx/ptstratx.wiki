@@ -1,4 +1,4 @@
-## Hello, I want to show you the difference between the PRO and the Free version of PTStratX.
+## I want to show you the difference between the PRO and the Free version of PTStratX.
 
 <br/>
 
