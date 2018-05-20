@@ -16,6 +16,10 @@ I'll show you!
 
 <br/>
 
+![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/oszi_pro.PNG)
+
+<br/>
+
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_input.png)
 
 <br/>
