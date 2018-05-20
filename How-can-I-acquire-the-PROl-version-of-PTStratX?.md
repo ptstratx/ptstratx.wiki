@@ -4,7 +4,7 @@ You will be asked for your username on TradingView, which is important to know, 
 
 At the end, the Bot will tell you the BTC address, where you should transfer the bitcoin to. Once you started the transfer of the bitcoins, please provide the transaction Id (txid) to the bot. It will speed up the activation of your TradingView account for the script.
 
-After we receive the confirmation of the payment, we will release you immediately, at the latest after 12 hours, for the PTStratX full version and you will have full access to the power of PTStratX.
+After we receive the confirmation of the payment, we will release you immediately, at the latest after 12 hours, for the PTStratX full version and you will have full access to the power of PTStratX PRO.
 
 If you have any questions or problems with the Bot, please contact us on one of the following Telegram groups:
 
