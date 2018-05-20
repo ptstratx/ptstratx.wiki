@@ -1,4 +1,4 @@
-## Hello people, you want to know what the transition from Free Edition to PTStratX PRO brings you benefits? I want to show you
+## Hello, I want to show you the difference between the PRO and the Free version of PTStratX.
 
 <br/>
 
