@@ -62,4 +62,6 @@
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/test4.PNG)
 
+If you like our work, we would be pleased about a donation
 
+BTC 37ufrNH75U4btRGn23PEnZmqdhn1gmysbf
