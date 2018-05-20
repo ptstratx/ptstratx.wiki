@@ -14,4 +14,5 @@ See the difference [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStr
 
 <br/>
 
+**Upgrade to PTStratX PRO:**
 **[@PTStratx_Bot](https://web.telegram.org/#/im?p=%40PTStratx_Bot) (Telegram)**
