@@ -9,5 +9,7 @@
 Link
 
 <br/>
+see the difference 
+<br/>
 
 Upgrade to PTStratX PRO: @PTStratx_Bot (Telegram) EMail: PRO@PTStratX.com
