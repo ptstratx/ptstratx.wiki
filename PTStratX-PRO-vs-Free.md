@@ -2,7 +2,7 @@
 
 <br/>
 
-**Get upgrade to PTStratX PRO:**
+**Upgrade to PTStratX PRO:**
 **[@PTStratx_Bot](https://web.telegram.org/#/im?p=%40PTStratx_Bot) (Telegram) EMail: PRO@PTStratX.com**
 
 <br/>
