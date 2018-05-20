@@ -1,10 +1,12 @@
-## Hello people, you want to know what the transition from Free Edition to PTStratX PRO brings you benefits?
-
-# I'll show you!
+## Hello people, you want to know what the transition from Free Edition to PTStratX PRO brings you benefits? I want to show you
 
 <br/>
 
+Get upgrade to PTStratX PRO: @PTStratx_Bot (Telegram) EMail: PRO@PTStratX.com
+
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_indikator.PNG)
+
+<br/>
 
 <br/>
 
