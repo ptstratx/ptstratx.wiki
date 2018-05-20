@@ -6,7 +6,7 @@
 
 <br/>
 
-## GET YOUR FREE [FREE PTStratX on Tradingview](https://www.tradingview.com/script/WS7r7ExV-PTStratX-Free-Multi-Period-Tester-for-Profit-Trailer-2/) <--
+## GET YOUR [FREE PTStratX on Tradingview](https://www.tradingview.com/script/WS7r7ExV-PTStratX-Free-Multi-Period-Tester-for-Profit-Trailer-2/) <--
 
 <br/>
 
