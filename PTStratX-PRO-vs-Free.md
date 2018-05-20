@@ -33,7 +33,8 @@ I'll show you!
 <br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/EMA%20free%20vs%20pro%202.png)
-
+<br/>
+## Top Accuracy of the Pro Version
 <br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/test1.PNG)
