@@ -19,4 +19,4 @@ See the difference [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStr
 
 If you like our work, we would be pleased about a donation
 
-BTC 37ufrNH75U4btRGn23PEnZmqdhn1gmysbf
+BTC: 37ufrNH75U4btRGn23PEnZmqdhn1gmysbf
