@@ -9,7 +9,7 @@
 Link
 
 <br/>
-see the difference 
+see the difference [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
 <br/>
 
-Upgrade to PTStratX PRO: @PTStratx_Bot (Telegram) EMail: PRO@PTStratX.com
+**[@PTStratx_Bot](https://web.telegram.org/#/im?p=%40PTStratx_Bot) (Telegram)**
