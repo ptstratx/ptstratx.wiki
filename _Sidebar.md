@@ -5,7 +5,7 @@
 
 ### Get PTStratX for FREE
 * [PTStratX Free Edition](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Free-Edition)
-* [Upgrade to PRO](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
+* [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
 
 ### Getting Started
 * [PTStratX Trial](https://github.com/ptstratx/ptstratx/wiki/How-can-I-test-PTStratX)
