@@ -14,7 +14,7 @@ GET [FREE PTStratX on Tradingview](https://www.tradingview.com/script/WS7r7ExV-P
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_indikator.PNG)
 
 <br/>
-
+**The Free is already delivering outstanding signals but our Pro still surpasses them**
 <br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/free_indikator_stairs.PNG)
