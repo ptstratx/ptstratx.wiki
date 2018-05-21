@@ -8,7 +8,7 @@
 * [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
 
 ### Getting Started
-* [Acquire PTStratX](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-PRO-version-of-PTStratX%3F/_edit)
+* [Get PTStratX PRO](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-PRO-version-of-PTStratX%3F)
 * [PTStratX on TradingView](https://github.com/ptstratx/ptstratx/wiki/Short-introduction-for-PTStratX-on-TradingView)
 * [Trade on Binance](https://www.binance.com/?ref=29313875)
 
