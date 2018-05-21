@@ -17,6 +17,15 @@ See the difference [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStr
 **Upgrade to PTStratX PRO:**
 **[@PTStratx_Bot](https://web.telegram.org/#/im?p=%40PTStratx_Bot) (Telegram)**
 
+<br/>
+
+If you have any questions or problems with the Bot, please contact us on one of the following Telegram groups:
+* [English (Telegram)](https://t.me/joinchat/E0sioVFomfOEJbRUK6gA_A)
+* [German (Telegram)](https://t.me/joinchat/F0Zt6w_pgIWJHb0NsfCFZA)
+<br/>
+Trade on [Binance / Best Exchange for PT2](https://www.binance.com/?ref=29313875)
+<br/>
+
 If you like our work, we would be pleased about a donation
 
 BTC: 37ufrNH75U4btRGn23PEnZmqdhn1gmysbf
