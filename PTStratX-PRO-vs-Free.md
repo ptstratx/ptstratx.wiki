@@ -23,7 +23,7 @@ GET [FREE PTStratX on Tradingview](https://www.tradingview.com/script/WS7r7ExV-P
 
 <br/>
 
-This addon is only available with the PRO
+**This addon is only available with the PRO**
 
 <br/>
 
