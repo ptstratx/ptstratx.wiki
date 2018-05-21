@@ -36,7 +36,7 @@ GET [FREE PTStratX on Tradingview](https://www.tradingview.com/script/WS7r7ExV-P
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/pro_input.png)
 <br/>
 
-## High accuracy of the indacators calculation
+## High accuracy of the indicators calculation
 <br/>
 
 ![](https://github.com/ptstratx/ptstratx/blob/master/Samples/pro_vs_free/BB_pro_vs_free.PNG)
