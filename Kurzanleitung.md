@@ -39,6 +39,7 @@ Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode z
 * STOCH
 * STOCHRSI
 * MACD
+* LOSS
 
 
 Wenn “--” als Strategie ausgewählt ist, wird die jeweilige Strategie nicht beachtet.
@@ -101,18 +102,16 @@ Wenn man DCA abschalten möchte, dann setzt man einfach den DEFAULT_DCA_buy_Trig
 
 **Bitte beachten:**
 
-Aufgrund der Tatsache, dass der strategy Tester von Tradingview nur ganzzahlige Coins kauft, empfehlen wir das Verhältnis zwischen Initial Capital und Order Size so einstellt, dass ihr beim Initial Buy mindestens 1000 Contracts kauft, damit der Fehler bei der ersten DCA Stufe maximal 0.1% beträgt.
-Andererseits dürft allerdings auch nicht zu viele Contracts kaufen, da Tradingview Probleme mit großen Zahlen hat, ich glaube es waren 10^12 oder 10^15 Contracts (Integer Overflow).
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+Aufgrund der Tatsache, dass der Strategy Tester von Tradingview nur ganzzahlige Coins kauft, empfehlen wir das Verhältnis zwischen Initial Capital und Order Size so einstellt, dass ihr beim Initial Buy mindestens 1000 Contracts kauft, damit der Fehler bei der ersten DCA Stufe maximal 0.1% beträgt.
+Andererseits dürft allerdings auch nicht zu viele Contracts kaufen, da Tradingview Probleme mit großen Zahlen hat, ich glaube es waren 10^12 oder 10^15 Contracts (Vermutung Integer Overflow).
 
 ***
 
 **Verkaufsstrategie**
 
-2 Sell-Indikatoren sind derzeit mit unterschiedlichen Indikatoren kombinierbar:
+5 Sell-Indikatoren sind derzeit mit unterschiedlichen Indikatoren kombinierbar:
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki_1.png" align="right" height="300" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki_1.png" align="right" height="450" width="400">
 
 * GAIN
 * EMAGAIN
@@ -136,7 +135,8 @@ Felder:
 * DEFAULT_Sell_Value den Wert, auf dem getriggert wird
 
 Stop_Loss_Value gibt den Drop an in % an, bei dem sofort verkauft wird.
-Zudem triggert Stop_Loss von den anderen Verkaufsstragien unabhängig davon ob sie true oder false sind. Stop_loss kann deaktivert werden, wenn man den Stop_Loss_Value auf 0 setzt.
+Zudem triggert Stop_Loss unabhängig davon ob die anderen Verkaufsstragien true oder false sind. <br/>
+Stop_loss kann deaktivert werden, wenn man den Stop_Loss_Value auf 0 setzt.
 
 ***
 **Trailing**
