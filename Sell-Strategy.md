@@ -1,8 +1,9 @@
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki_1.png" align="right" height="500" width="350">
 <br/>
-Up to 3 indicators with freely adjustable value ​​can be used in one Sell strategy.
+Up to 12 indicators with freely adjustable value ​​can be used in one Sell strategy.
 
+* GAIN
 * EMAGAIN
 * EMASPREAD
 * SMAGAIN
