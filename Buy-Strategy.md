@@ -32,9 +32,9 @@ For a more detailed explanation of possible buy and buy limit values, please see
 
 
 **Please note:**
-* The OBV indicator is not yet available, as the implementation in PT2 doesnot match the common OBV values of TV
-* The StochRSI in PT2 is a different implementation than what you usually use in TV. We tried to match as much as possible with the PT2 values.
-* With PT2, only certain time periods (specified by the respective stock exchange) are available (e.g. 5m, 15m, 1h). Please make sure to set your chart period / indicator period accordingly (more in the [Indicator](https://github.com/ptstratx/ptstratx/wiki/Indikator-Parameter) section.
+* The OBV indicator is not yet available, as the implementation in PT2 does not match the common OBV values of TV
+* The StochRSI in PT2 is a different implementation than what you usually use in TV. We tried to match the values with PT2 as much as possible. Right now, we do not recommend to use it, we are in touch with the PT team for further clarification.
+* With PT2, only certain time periods (specified by the respective stock exchange) are available (e.g. 5m, 15m, 1h). Please make sure to set your chart period/indicator period accordingly (more in the [Indicator](https://github.com/ptstratx/ptstratx/wiki/Indikator-Parameter) section.
 
 ***
 
