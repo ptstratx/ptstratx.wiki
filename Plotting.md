@@ -19,7 +19,7 @@ The SOM triggers are shown in the chart as letters if SOM is currently active:
 * The min/max_change trigger is visualized by an `M`.
 * The dca_min/max_change trigger by an `MD`.
 * The drop trigger by a `D`.
-* The noise trigger by an `R`.
+* The rise trigger by an `R`.
 
 The letters for the (DCA-) max_change trigger and the rise trigger are shown above the candles, for the (DCA-) min_change trigger, as well as for the drop trigger below the candles.
 
