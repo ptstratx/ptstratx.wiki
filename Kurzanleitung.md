@@ -97,7 +97,14 @@ Wenn man immer auf demselben Drop auslösen möchte, muss man bei allen DCA Ande
 
 Wenn man DCA abschalten möchte, dann setzt man einfach den DEFAULT_DCA_buy_Trigger und DEFAULT_DCA_buy_Trigger_1 auf 0, oder alternativ wählt man für alle 5 DCA Strategien "--" aus.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/>
+
+**Bitte beachten:**
+
+Aufgrund der Tatsache, dass der strategy Tester von Tradingview nur ganzzahlige Coins kauft, empfehlen wir das Verhältnis zwischen Initial Capital und Order Size so einstellt, dass ihr beim Initial Buy mindestens 1000 Contracts kauft, damit der Fehler bei der ersten DCA Stufe maximal 0.1% beträgt.
+Andererseits dürft allerdings auch nicht zu viele Contracts kaufen, da Tradingview Probleme mit großen Zahlen hat, ich glaube es waren 10^12 oder 10^15 Contracts (Integer Overflow).
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 
