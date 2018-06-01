@@ -1,10 +1,11 @@
-<br/>
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/SOMwiki.png" align="right" height="350" width="350">
 
-<br/>
+With the **S**ell **O**nly **M**ode parameters you can set different triggers to prevent further buys and diminish the risk of buying in bad (market) conditions.
 
-With the SOM parameters, just as in PT2, when a single coin or even the bot is put into sell only mode, it is set.
+**Fields:**
+* DEFAULT_rebuy_timeout and DEFAULT_DCA_rebuy_timeout set the wait time in minutes, after the coin was bought or sold the last time
+* For the explanation of the further fields, see the Profit Trailer wiki [Sell Only Mode Settings](https://wiki.profittrailer.com/doku.php?id=pairs.properties#sell_only_mode_settings):
 
-<br/>
 
-If the behavior of the triggers is not known, you will find detailed descriptions in the Profit Trailer Wiki.
+***
+Next: [Trailing](https://github.com/ptstratx/ptstratx/wiki/Trailing)
