@@ -25,9 +25,9 @@ Please be aware, that GAIN is a mandatory strategy and cannot be disabled.
 * DEFAULT_sell_value sets the value of the selected indicator on which to trigger, e.g. HIGHBB 20.
 * DEFAULT_stop_loss_trigger set the value that will trigger a stop loss order. 0 disables stop losss, negative value enables SL.
 
-**For example:**
+**Example:**
 
-  HIGHBB 20 is only true if the price is lower HIGHBB 20. Above, this indicator is false.
+* HIGHBB 20 is only true if the price is lower HIGHBB 20. Above, this indicator is false.
 
 For further explanation, see the Profit Trailer wiki:
 
