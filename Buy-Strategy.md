@@ -25,7 +25,8 @@ If "--" is choosen as an indictator, the respective strategy is ignored.
 * DEFAULT_buy_Value sets the value for the selected indicator when it triggers, e.g. EMAGAIN -0.5.
 * DEFAULT_buy_Value_Limit limits the range of the indicator, for example:
 
-  EMAGAIN -0.5 / -1.5 is only true if the gain is in the range of -0.5 - -1.5. Below or above the indicator is false.
+**For example:**
+* EMAGAIN -0.5 / -1.5 is only true if the gain is in the range of -0.5 - -1.5. Below or above the indicator is false.
 
 For a more detailed explanation of possible buy and buy limit values, please see the [Profit Trailer wiki](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
 
