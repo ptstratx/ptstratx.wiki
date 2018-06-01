@@ -163,7 +163,7 @@ Das Trailing startet erst wenn alle ausgewählten Indikatoren „True“ sind.
 **Bitte beachten:**
 Durch die Einschränkungen von Tradingview, hauptsächlich die maximale Auflösung von 1 Minuten Candles (PT erhält mehrere Preise Updates pro Minute) ist das Trailing nur eine Annäherung.<br/>
 Wir haben es natürlich versucht möglichst genau zu implementieren, allerdings bleiben durch die Einschränkungen von  Tradingview nach wie vor Abweichungen, die mit steigender Chart Periode größer werden.
-Nehmen wir uns z.B. einen 1h Chart her, dort bekommt man pro Stunde nur einen Preis geliefert, PT hat in dieser Stunde allerdings schon 60*(Aktualisierungrate von PT / Minute ≈ 6) erhalten.<br/>
+Nehmen wir uns z.B. einen 1h Chart her, dort bekommt man pro Stunde nur einen Preis geliefert, PT hat in dieser Stunde allerdings schon 60 * (Aktualisierungrate von PT / Minute ≈ 6) Preise erhalten.<br/>
 Daher ist es eigentlich empfehlenswert Trailing nur im 1 Minuten Chart (maximal vielleicht noch im 3 oder 5 Minuten Chart) zu verwenden.
 
 ***
