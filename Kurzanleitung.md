@@ -34,6 +34,7 @@ Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode z
 * LOWBB
 * BBWIDTH
 * RSI
+* STOCH
 * STOCHRSI
 * MACD
 
@@ -71,7 +72,7 @@ Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend.
 **Bitte beachten:**
 Die Perioden der Indikatoren sollten immer größer sein als die Chart Periode.
 
-<br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/>
 
 
 ***
@@ -90,7 +91,7 @@ Bis zu 3 Indikatoren können für DCA kombiniert werden, DCA Anderson ist darüb
 
 Die beiden zusätzlichen Indikatoren werden genau wie die Buy-Indikatoren verwendet und hier nicht weiter beschrieben. Siehe oben.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 
@@ -118,7 +119,7 @@ Gain ist dabei immer automatisch die
 DEFAULT_Sell_Strategy A
 
 Felder:
-* DEFAULT_Sell_Stratgey beschreibt den Indikator
+* DEFAULT_Sell_Strategy beschreibt den Indikator
 * DEFAULT_Sell_Value den Wert, auf dem getriggert wird
 
 Stop_Loss_Value gibt den Drop an in % an, bei dem sofort verkauft wird.
@@ -139,7 +140,7 @@ Das Trailing startet erst wenn alle ausgewählten Indikatoren „True“ sind.
 
 **Backtesting**
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/BacktestWiki.png" align="right" height="200" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/BacktestWiki_1.png" align="right" height="250" width="350">
 
 Hier wird der Zeitbereich des Charts bestimmt, welcher von der Strategie zur Auswertung herangezogen wird.
 
@@ -149,7 +150,7 @@ Hier wird der Zeitbereich des Charts bestimmt, welcher von der Strategie zur Aus
 
 **Grafische Darstellung**
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/PlottingWiki.png" align="right" height="400" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/PlottingWiki_1.png" align="right" height="450" width="350">
 
 Das Plotten bezeichnet die Visualisierung der unterschiedlichen Indikatoren auf ihr Verhalten. Sie werden im Chart markiert, wenn sie „True“ sind.
 
@@ -177,3 +178,5 @@ https://chrome.google.com/webstore/detail/ptstratx-share-settings/kakgppgfnajffm
 Bekannte Probleme
 Wenn Ihr irgendein seltsames Verhalten des Scriptes feststellt, liegt das häufig an Tradingview.
 Lösungsansätze sind entweder die Seite neu zu laden, das Script neu hinzu zufügen oder den Browser komplett neu starten.
+Zudem ist es in letzter Zeit immer wieder vorgekommen, dass Tradingview kurz nach dem Hinzufügen des Indikators einen compilation error gemeldet hat, dies ist meist ein temporäres Problem von Tradingview.
+Wenn der Fehler auftritt hilft es meistens es in Abstand von einigen Sekunden mehrmals zu versuchen das Script hinzuzufügen, bzw. auch mal 10-15 Minuten zu warten uns es dann nochmal zu probieren.
