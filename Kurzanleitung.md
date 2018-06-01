@@ -64,7 +64,7 @@ Die Indikatoren-Parameter sind essenziell f체r die Berechnung der Indikatoren f�
 
 Wie die einzelnen Parameter einen Indikator ergeben, wird hier nicht weiter beschrieben. Bei Bedarf kann es im Internet / PT Wiki recherchiert werden.
 
-[Indicator Settings](https://wiki.profittrailer.com/doku.php?id=indicators.properties)
+[Indikator Settings](https://wiki.profittrailer.com/doku.php?id=indicators.properties)
 
 Ansonsten sind die Parameter mit ihren Beschreibungen selbsterkl채rend. 
 
@@ -83,7 +83,7 @@ Mit den **S**ell **O**nly **M**ode Parametern kannst du verschiedene Trigger set
 
 **Felder:**
 * DEFAULT_rebuy_timeout und DEFAULT_DCA_rebuy_timeout setzen das Timeout in Minuten f체r weiter Nachk채ufe, nachdem ein Coin das letzte mal gekauft (DCA) oder verkauft wurde.
-* Weitere Erl채uterungen zu dem rebuy_timeout und zu den weiteren Triggern kannst du dem Profit Trailer Wiki entnehmen [Sell Only Mode Settings](https://wiki.profittrailer.com/doku.php?id=pairs.properties#sell_only_mode_settings):
+* Weitere Erl채uterungen zu dem rebuy_timeout und zu den weiteren Triggern kannst du dem Profit Trailer Wiki entnehmen [Sell Only Mode Settings](https://wiki.profittrailer.com/doku.php?id=pairs.properties#sell_only_mode_settings)
 
 ***
 
