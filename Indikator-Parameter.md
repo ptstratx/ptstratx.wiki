@@ -1,4 +1,4 @@
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/IndiWiki.png" align="right" height="550" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/IndiWiki_1.png" align="right" height="550" width="350">
 <br/>
 
 The parameterization of PTStratx indicators works just like you are used to in charting. 
