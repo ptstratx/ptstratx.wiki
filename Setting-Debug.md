@@ -1,4 +1,4 @@
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/PlottingWiki.png" align="right" height="400" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/PlottingWiki_1.png" align="right" height="450" width="350">
 <br/>
 
 When the debug mode setting is enabled, the selected indicators of the strategy will be plotted in the chart.
