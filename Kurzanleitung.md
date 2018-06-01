@@ -10,7 +10,9 @@ Selbst erfahrene Trader und Chartanalysten haben nun große Schwierigkeiten eine
 Mit unserem Script ist es ein leichtes, diese „beste“ Strategie zu finden, diese visuell zu prüfen und als Strategie mit historischen Daten backtesten zu können.
 	 	 	
 Man erkennt sofort, wie gut eine Strategie ist und über den Strategie Tester in TradigView auch, wie ertragreich diese gewesen wäre.
-Allgemeine Hinweise
+
+Allgemeine Hinweise:
+
 Für bestmögliche Ergebnisse muss man die Candle Periode des Charts auf 1,3 oder 5 min benutzen da dies dem Trailing, Buy, DCA und Sell verhalten des Profit Trailer am genauesten folgt.
 
 Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode zu wählen, z.B. 30 min oder 1h, die ersten Einstellungen zu testen und dann die Periode wie oben beschrieben auf 1, 3 oder 5 min zu reduzieren und die Einstellungen zu verfeinern. 
@@ -48,14 +50,8 @@ Felder:
 
   EMAGAIN -0.5 / -1.5 ist nur „True“ wenn der Gain sich im Bereich von -0.5 -- -1.5 befindet. Darunter oder darüber ist der Indikator False.
 
-
-**Bitte beachten:**
-Mit ProfitTrailer sind nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich.
-Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
-
-
 **Hinweise:**
-* Beim StochRSI warten wir auf die endgültige PT2 Implementierung und werden das dann versuchen entsprechend der PT2 Funktionsweise nachzubauen.
+* Beim StochRSI sind zum Teil größere Abweichungen aufgefallen, daher wird zurzeit davon abgeraten den StochRSI zu nutzen, wir stehen zurzeit mit dem PT zur Klärung im Kontakt 
 
 ***
 
@@ -65,31 +61,41 @@ Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
 
 Die Indikatoren-Parameter sind essenziell für die Berechnung der Indikatoren für Buy, Sell und DCA
 
-Wie die einzelnen Parameter einen Indikator ergeben, wird hier nicht weiter beschrieben. Bei Bedarf kann es im Internet recherchiert werden.
+Wie die einzelnen Parameter einen Indikator ergeben, wird hier nicht weiter beschrieben. Bei Bedarf kann es im Internet / PT Wiki recherchiert werden.
+
+https://wiki.profittrailer.com/doku.php?id=indicators.properties
 
 Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend. 
 
 **Bitte beachten:**
 Die Perioden der Indikatoren sollten immer größer sein als die Chart Periode.
 
-<br/><br/><br/><br/><br/>
+Zudem sind mit ProfitTrailer nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich.
+
+<br/><br/><br/><br/>
 
 
 ***
 
 **DCA Strategie**
 
-Bis zu 3 Indikatoren können für DCA kombiniert werden, DCA Anderson ist darüber hinaus immer aktiv, sobald eine DCA Buystrat ausgewählt wurde.
+Bis zu 5 Strategien können für DCA kombiniert werden, DCA Anderson ist darüber hinaus immer aktiv, sobald eine DCA Buystrat ausgewählt wurde.
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCAWiki_new.png" align="right" height="500" width="400">
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCA_AndersonWiki.png" align="right" height="500" width="400">
 
+DEFAULT_DCA_max_buy_times definiert die maximale Anzahl an DCA Stufen.
+Wenn es auf 0 eingestellt wird, ist die Funktion deaktiviert.
 
-* Will man die DCA Stufen bei unterschiedlichen Drops auslösen lassen, muss man bei den DCA_Buy_Trigger unterschiedliche Werte eintragen.  
-* Wenn man immer auf demselben Drop auslösen möchte, muss man bei allen DCA Anderson-Stufen denselben Wert eingeben.
-* Wenn man Anderson abschalten möchte, dann setzt man einfach die DCA_Buy_Trigger auf 0.
+Mit einem Häckchen bei DEFAULT_DCA_ignore_sell_only_mode kann man DCA Käufe auch während SOM erlauben.
 
-Die beiden zusätzlichen Indikatoren werden genau wie die Buy-Indikatoren verwendet und hier nicht weiter beschrieben. Siehe oben.
+DEFAULT_DCA_buy_trigger (unnummeriert) ist immer aktiv wenn der jeweilige nummerierte DCA_buy_trigger auf 0 eingestellt sind, und automatisch ab der 10ten DCA Stufe (es sind bis zu 60 möglich mit PTSTratX)
+
+Für DEFAULT_DCA_buy_percentage gilt analog zu DEFAULT_DCA_buy_trigger das gleiche.
+
+Wenn man immer auf demselben Drop auslösen möchte, muss man bei allen DCA Anderson-Stufen denselben Wert eingeben, oder alternativ den DEFAULT_DCA_buy_Trigger (Parameter ohne Nummerierung verwenden) und alle Buy_Trigger mit Nummerierung auf 0 setzen
+
+Wenn man DCA abschalten möchte, dann setzt man einfach den DEFAULT_DCA_buy_Trigger und DEFAULT_DCA_buy_Trigger_1 auf 0, oder alternativ wählt man für alle 5 DCA Strategien "--" aus.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -178,5 +184,6 @@ https://chrome.google.com/webstore/detail/ptstratx-share-settings/kakgppgfnajffm
 Bekannte Probleme
 Wenn Ihr irgendein seltsames Verhalten des Scriptes feststellt, liegt das häufig an Tradingview.
 Lösungsansätze sind entweder die Seite neu zu laden, das Script neu hinzu zufügen oder den Browser komplett neu starten.
+
 Zudem ist es in letzter Zeit immer wieder vorgekommen, dass Tradingview kurz nach dem Hinzufügen des Indikators einen compilation error gemeldet hat, dies ist meist ein temporäres Problem von Tradingview.
 Wenn der Fehler auftritt hilft es meistens es in Abstand von einigen Sekunden mehrmals zu versuchen das Script hinzuzufügen, bzw. auch mal 10-15 Minuten zu warten uns es dann nochmal zu probieren.
