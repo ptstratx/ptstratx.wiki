@@ -78,6 +78,18 @@ Zudem sind mit ProfitTrailer nur bestimmte, von der jeweiligen Börse vorgegeben
 
 ***
 
+**SOM Parameter**
+
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SOMwiki.png" align="right" height="350" width="350">
+
+Mit den **S**ell **O**nly **M**ode Parametern kannst du verschiedene Trigger setzen um zukünftige Buys zu verhindern und dadurch das Risiko von Käufen während schlechten Marktphasen reduzieren.
+
+**Fields:**
+* DEFAULT_rebuy_timeout und DEFAULT_DCA_rebuy_timeout setzen das Timeout in Minuten für weiter Nachkäufe, nachdem ein Coin das letzte mal gekauft (DCA) oder verkauft wurde.
+* Weitere Erläuterungen zu dem rebuy_timeout und zu den weiteren Triggern kannst du dem Profit Trailer Wiki entnehmen<br/> [Sell Only Mode Settings](https://wiki.profittrailer.com/doku.php?id=pairs.properties#sell_only_mode_settings):
+
+***
+
 **DCA Strategie**
 
 Bis zu 5 Strategien können für DCA kombiniert werden, DCA Anderson ist darüber hinaus immer aktiv, sobald eine DCA Buystrat ausgewählt wurde.
@@ -103,7 +115,7 @@ Wenn man DCA abschalten möchte, dann setzt man einfach den DEFAULT_DCA_buy_Trig
 **Bitte beachten:**
 
 Aufgrund der Tatsache, dass der Strategy Tester von Tradingview nur ganzzahlige Coins kauft, empfehlen wir das Verhältnis zwischen Initial Capital und Order Size so einstellt, dass ihr beim Initial Buy mindestens 1000 Contracts kauft, damit der Fehler bei der ersten DCA Stufe maximal 0.1% beträgt. <br/>
-**Dies gilt nur wenn ihr DEFAULT_DCA_buy_percentage != 100 nutzt!!!**
+**Dies gilt nur wenn ihr DEFAULT_DCA_buy_percentage != 100 nutzt!!!**<br/>
 Andererseits dürft allerdings auch nicht zu viele Contracts kaufen, da Tradingview Probleme mit großen Zahlen hat, ich glaube es waren 10^12 oder 10^15 Contracts (Vermutung Integer Overflow).<br/>
 **Dies gilt auch für DEFAULT_DCA_buy_percentage = 100!!!**
 
@@ -152,7 +164,7 @@ Diese sind auch wie im PT2 preis-bezogene Trailing-Werte.
 Das Trailing startet erst wenn alle ausgewählten Indikatoren „True“ sind.
 
 **Bitte beachten:**
-Durch die Einschränkungen von Tradingview, maßgeblich die die maximale Auflösung von 1 Minuten Candles ist das Trailing nur eine Annäherung.<br/>
+Durch die Einschränkungen von Tradingview, hauptsächlich die maximale Auflösung von 1 Minuten Candles ist das Trailing nur eine Annäherung.<br/>
 Wir haben es natürlich versucht möglichst genau zu implementieren, allerdings bleiben durch die Einschränkungen von  Tradingview nach wie vor Abweichungen, die mit steigender Chart Periode größer werden.<br/>
 Daher ist es eigentlich nur empfehlenswert Trailing nur im 1 Minuten Chart (maximal vielleicht noch 3 oder 5 Minuten Chart) zu verwenden.
 
