@@ -31,18 +31,20 @@ The _Anderson_ strategy is automatically used, when DCA is used and any Indicato
 * DEFAULT_DCA_buy_Value sets the value for the selected indicator when it triggers, e.g. EMAGAIN -0.5.
 * DEFAULT_DCA_buy_Value_Limit limits the range of the indicator, for example:
 
+* DEFAULT_DCA_max_buy_times set the amount of triggers. 0 disables DCA
+* DEFAULT_DCA_ignore_sell_only_mode still allows DCA buys, although SOM is triggered
+* DEFAULT_DCA_buy_trigger is the default trigger value (e.g. if the individual DEFAULT_DCA_buy_trigger1-9 is set to 0 or if DEFAULT_DCA_max_buy_times > 9, for triggers > 9, this value is used)
+* DEFAULT_DCA_buy_trigger1-9 is the individual trigger value per step
+* DEFAULT_DCA_buy_percentage customises the percentage of coins to purchase when making a DCA buy in relation to overall coins owned. Usually 100 for 100%.
+* DEFAULT_DCA_buy_percentage1-9 set the individual percentage value per trigger step.
+
+**For Example:**
+
 EMAGAIN -0.5 / -1.5 is only true if the gain is in the range of -0.5 - -1.5. Below or above the indicator is false.
 
-For a more detailed explanation of possible buy and buy limit values, please see the [Profit Trailer wiki](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
-
-* DEFAULT_DCA_max_buy_times
-* DEFAULT_DCA_ignore_sell_only_mode
-* DEFAULT_DCA_buy_trigger
-* DEFAULT_DCA_buy_trigger1-9
-* DEFAULT_DCA_buy_percentage
-* DEFAULT_DCA_buy_percentage1-9
-
-For further explanation of the Anderson parameters, please see the [Profit Trailer wiki](https://wiki.profittrailer.com/doku.php?id=dca_buying)
+For further explanation, see the Profit Trailer wiki:
+* [Buy and Sell Strategies](https://wiki.profittrailer.com/doku.php?id=buy_and_sell_strategies)
+* [Anderson / DCA Buying](https://wiki.profittrailer.com/doku.php?id=dca_buying)
 
 
 **Please note:**
