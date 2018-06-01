@@ -26,7 +26,7 @@
 * [Trailing](https://github.com/ptstratx/ptstratx/wiki/Trailing)
 
 ### Indicators
-* [Parameter](https://github.com/ptstratx/ptstratx/wiki/Indikator-Parameter)
+* [Parameter](https://github.com/ptstratx/ptstratx/wiki/Indicator-Parameter)
 
 ### Backtest & Plotting
 * [Backtest](https://github.com/ptstratx/ptstratx/wiki/Backtesting)
