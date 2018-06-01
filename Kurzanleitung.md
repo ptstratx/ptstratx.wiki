@@ -13,7 +13,7 @@ Man erkennt sofort, wie gut eine Strategie ist und über den Strategie Tester in
 
 **Allgemeine Hinweise:**
 
-Für bestmögliche Ergebnisse, **die am ehesten mit PT vergleichbar sind**, muss man die Candle Periode des Charts auf 1,3 oder 5 min benutzen da dies dem Trailing, Buy, DCA und Sell verhalten des Profit Trailer am genauesten folgt.
+Für bestmögliche Ergebnisse, **die am ehesten mit PT vergleichbar sind**, muss man die Candle Periode des Charts auf 1,3 oder 5 min setzen da dies dem Trailing, Buy, DCA und Sell Verhalten des Profit Trailer am genauesten folgt.
 
 Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode zu wählen, z.B. 30 min oder 1h, die ersten Einstellungen zu testen und dann die Periode wie oben beschrieben auf 1, 3 oder 5 min zu reduzieren und die Einstellungen zu verfeinern. 
 
@@ -77,7 +77,7 @@ Zudem sind mit ProfitTrailer nur bestimmte, von der jeweiligen Börse vorgegeben
 
 **SOM Parameter**
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SOMwiki.png" align="right" height="350" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SOMwiki.png" align="right" height="400" width="400">
 
 Mit den **S**ell **O**nly **M**ode Parametern kannst du verschiedene Trigger setzen um zukünftige Buys zu verhindern und dadurch das Risiko von Käufen während schlechten Marktphasen reduzieren.
 
@@ -161,9 +161,10 @@ Diese sind auch wie im PT2 preis-bezogene Trailing-Werte.
 Das Trailing startet erst wenn alle ausgewählten Indikatoren „True“ sind.
 
 **Bitte beachten:**
-Durch die Einschränkungen von Tradingview, hauptsächlich die maximale Auflösung von 1 Minuten Candles ist das Trailing nur eine Annäherung.<br/>
-Wir haben es natürlich versucht möglichst genau zu implementieren, allerdings bleiben durch die Einschränkungen von  Tradingview nach wie vor Abweichungen, die mit steigender Chart Periode größer werden.<br/>
-Daher ist es eigentlich nur empfehlenswert Trailing nur im 1 Minuten Chart (maximal vielleicht noch 3 oder 5 Minuten Chart) zu verwenden.
+Durch die Einschränkungen von Tradingview, hauptsächlich die maximale Auflösung von 1 Minuten Candles (PT erhält mehrere Preise Updates pro Minute) ist das Trailing nur eine Annäherung.<br/>
+Wir haben es natürlich versucht möglichst genau zu implementieren, allerdings bleiben durch die Einschränkungen von  Tradingview nach wie vor Abweichungen, die mit steigender Chart Periode größer werden.
+Nehmen wir uns z.B. einen 1h Chart her, dort bekommt man pro Stunde nur einen Preis geliefert, PT hat in dieser Stunde allerdings schon 60*(Aktualisierungrate von PT / Minute ≈ 6) erhalten.<br/>
+Daher ist es eigentlich empfehlenswert Trailing nur im 1 Minuten Chart (maximal vielleicht noch im 3 oder 5 Minuten Chart) zu verwenden.
 
 ***
 
