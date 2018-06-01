@@ -71,7 +71,7 @@ Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend.
 **Bitte beachten:**
 Die Perioden der Indikatoren sollten immer größer sein als die Chart Periode.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 
 ***
@@ -80,7 +80,9 @@ Die Perioden der Indikatoren sollten immer größer sein als die Chart Periode.
 
 Bis zu 3 Indikatoren können für DCA kombiniert werden, DCA Anderson ist darüber hinaus immer aktiv, sobald eine DCA Buystrat ausgewählt wurde.
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCAWiki.png" align="right" height="500" width="400">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCAWiki_new.png" align="right" height="500" width="400">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCA_AndersonWiki.png" align="right" height="500" width="400">
+
 
 * Will man die DCA Stufen bei unterschiedlichen Drops auslösen lassen, muss man bei den DCA_Buy_Trigger unterschiedliche Werte eintragen.  
 * Wenn man immer auf demselben Drop auslösen möchte, muss man bei allen DCA Anderson-Stufen denselben Wert eingeben.
@@ -88,7 +90,7 @@ Bis zu 3 Indikatoren können für DCA kombiniert werden, DCA Anderson ist darüb
 
 Die beiden zusätzlichen Indikatoren werden genau wie die Buy-Indikatoren verwendet und hier nicht weiter beschrieben. Siehe oben.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 
@@ -96,11 +98,21 @@ Die beiden zusätzlichen Indikatoren werden genau wie die Buy-Indikatoren verwen
 
 2 Sell-Indikatoren sind derzeit mit unterschiedlichen Indikatoren kombinierbar:
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki.png" align="right" height="300" width="350">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/SellWiki_1.png" align="right" height="300" width="350">
 
 * GAIN
+* EMAGAIN
+* EMASPREAD
+* SMAGAIN
+* SMASPREAD
+* SMACROSS
+* EMACROSS
 * HIGHBB
+* LOWBB
 * RSI
+* STOCH
+* STOCHRSI
+* MACD
 
 Gain ist dabei immer automatisch die
 DEFAULT_Sell_Strategy A
