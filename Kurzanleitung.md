@@ -102,8 +102,10 @@ Wenn man DCA abschalten möchte, dann setzt man einfach den DEFAULT_DCA_buy_Trig
 
 **Bitte beachten:**
 
-Aufgrund der Tatsache, dass der Strategy Tester von Tradingview nur ganzzahlige Coins kauft, empfehlen wir das Verhältnis zwischen Initial Capital und Order Size so einstellt, dass ihr beim Initial Buy mindestens 1000 Contracts kauft, damit der Fehler bei der ersten DCA Stufe maximal 0.1% beträgt.
-Andererseits dürft allerdings auch nicht zu viele Contracts kaufen, da Tradingview Probleme mit großen Zahlen hat, ich glaube es waren 10^12 oder 10^15 Contracts (Vermutung Integer Overflow).
+Aufgrund der Tatsache, dass der Strategy Tester von Tradingview nur ganzzahlige Coins kauft, empfehlen wir das Verhältnis zwischen Initial Capital und Order Size so einstellt, dass ihr beim Initial Buy mindestens 1000 Contracts kauft, damit der Fehler bei der ersten DCA Stufe maximal 0.1% beträgt. <br/>
+**Dies gilt nur wenn ihr DEFAULT_DCA_buy_percentage != 100 nutzt!!!**
+Andererseits dürft allerdings auch nicht zu viele Contracts kaufen, da Tradingview Probleme mit großen Zahlen hat, ich glaube es waren 10^12 oder 10^15 Contracts (Vermutung Integer Overflow).<br/>
+**Dies gilt auch für DEFAULT_DCA_buy_percentage = 100!!!**
 
 ***
 
@@ -149,6 +151,11 @@ Felder:
 Diese sind auch wie im PT2 preis-bezogene Trailing-Werte. 
 Das Trailing startet erst wenn alle ausgewählten Indikatoren „True“ sind.
 
+**Bitte beachten:**
+Durch die Einschränkungen von Tradingview, maßgeblich die die maximale Auflösung von 1 Minuten Candles ist das Trailing nur eine Annäherung.<br/>
+Wir haben es natürlich versucht möglichst genau zu implementieren, allerdings bleiben durch die Einschränkungen von  Tradingview nach wie vor Abweichungen, die mit steigender Chart Periode größer werden.<br/>
+Daher ist es eigentlich nur empfehlenswert Trailing nur im 1 Minuten Chart (maximal vielleicht noch 3 oder 5 Minuten Chart) zu verwenden.
+
 ***
 
 **Backtesting**
@@ -165,22 +172,15 @@ Hier wird der Zeitbereich des Charts bestimmt, welcher von der Strategie zur Aus
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/PlottingWiki_1.png" align="right" height="450" width="350">
 
-Das Plotten bezeichnet die Visualisierung der unterschiedlichen Indikatoren auf ihr Verhalten. Sie werden im Chart markiert, wenn sie „True“ sind.
-
-* 2	= grübe Markierung im Chart, wenn alle verwendeten Buy-Indikatoren „True“ sind
-
-* 3	= grüne Markierung im Chart mit Pfeilen, wenn alle verwendeten Buy-Indikatoren „True“ sind
-
-* 4-8  	= 5 Buy-Indikatoren
-
-* 9 = Orange Markierung im Chart, wenn alle verwendeten DCA-Indikatoren „True“ sind
-
-* 10-12 = 3 DCA-Indikatoren
-
-* 13 = rote Markierung im Chart, wenn alle verwendeten Sell-Indikatoren „True“ sind
-
-
+Wenn das Häckchen bei Show Setting Debug Mode with Letters gesetzt ist, werden die einzelnen Buy/DCA Strategien im Chart als Buchstaben dargestellt wenn sie true sind.
+Allerdings muss dazu auch noch das Häckchen gesetzt sein bei z.B. Show Buystrat A für die Buy Strategie A.<br/>
 Die grünen Buchstaben stellen die Buy-Indikatoren und die orangenen Buchstaben die DCA-Buy-Indikatoren dar. 
+
+Show Buystrat ALL, Show DCA Buystrat ALL und Show SellStrat ALL werden alle nur über das jeweilige Häckchen dort ein-/ausgeschaltet und sind somit unabhängig von Show Setting Debug Mode with Letters.<br/>
+Sie visualisieren den Zeitpunkt, wenn alle Buy-/DCA-/SellStrats true sind, durch die Darstellung von einem Balken. Dabei wird Buy als grüner, DCA als orangener und Sell als roter Balken dargestellt.<br/>
+Die Visualisierung ignoriert einen aktiven SOM Modus.
+
+Durch Show Trailing Debug Informations werden weitere Informationen zum Trailing dargestellt, wie z.B. der Trailing Startpreis
 
 ***
 
