@@ -13,6 +13,7 @@ Up to 12 indicators with freely adjustable value ​​can be used in one Sell s
 * HIGHBB
 * LOWBB
 * RSI
+* STOCH
 * STOCHRSI
 * MACD
 
