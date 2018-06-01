@@ -23,5 +23,9 @@ The SOM triggers are shown in the chart as letters if SOM is currently active:
 
 The letters for the (DCA-) max_change trigger and the rise trigger are shown above the candles, for the (DCA-) min_change trigger, as well as for the drop trigger below the candles.
 
+### Input Validation
+
+Right now, we validate the buy values and buy limit values according to the ProfitTrailer wiki. If they mismatch or don't make sense, you will be notified by a text information in the chart.
+
 ***
-Next: [Debug Mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
+Next: [Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Oscillator-Addon)
