@@ -20,12 +20,12 @@ The following indicators are available:
 * MACD
 * LOSS
 
-If "--" is choosen as an indictator, the respective strategy is ignored.
+If "--" is chosen as an indicator, the respective strategy is ignored.
 
 <img src="https://github.com/ptstratx/ptstratx/blob/master/images/DCA_AndersonWiki.png" align="right" height="400" width="350">
 
 
-The _Anderson_ strategy is automatically used, when DCA is used and any Indicator selected. If you want to use Anderson only, without any further Indicator, just select Anderson a the only strategy. If you use any other Indicator, there is no need to additionally select Anderon.
+The _Anderson_ strategy is automatically used when DCA is used and any Indicator selected. If you want to use Anderson only, without any further Indicator, just select Anderson a the only strategy. If you use any other Indicator, there is no need to additionally select Anderon.
 
 **Fields:**
 * DEFAULT_DCA_buy_Value sets the value for the selected indicator when it triggers, e.g. EMAGAIN -0.5.
@@ -49,9 +49,9 @@ For further explanation, see the Profit Trailer wiki:
 
 **Please note:**
 * When using DEFAULT_DCA_buy_percentage parameters other than 100%, please see the comments on the TradingView Strategy Tester.
-* The OBV indicator is not yet available, as the implementation in PT2 doesnot match the common OBV values of TV
-* The StochRSI in PT2 is a different implementation than what you usually use in TV. We tried to match as much as possible with the PT2 values.
-* With PT2, only certain time periods (specified by the respective stock exchange) are available (e.g. 5m, 15m, 1h). Please make sure to set your chart period / indicator period accordingly (more in the Indicator section.
+* The OBV indicator is not yet available, as the implementation in PT2 does not match the common OBV values of TV
+* The StochRSI in PT2 is a different implementation than what you usually use in TV. We tried to match the values with PT2 as much as possible. Right now, we do not recommend to use it, we are in touch with the PT team for further clarification.
+* With PT2, only certain time periods (specified by the respective stock exchange) are available (e.g. 5m, 15m, 1h). Please make sure to set your chart period/indicator period accordingly (more in the Indicator section.
 
 ***
 Next: [Sell Strategy](https://github.com/ptstratx/ptstratx/wiki/Sell-Strategy)
