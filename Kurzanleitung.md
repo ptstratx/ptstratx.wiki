@@ -60,7 +60,7 @@ Auch mit Tradingview sind nur bestimmte vorgegebene Perioden möglich.
 
 **Indikatoren Parameter**
 
-<img src="https://github.com/ptstratx/ptstratx/blob/master/images/IndiWiki.png" align="right" height="500" width="400">
+<img src="https://github.com/ptstratx/ptstratx/blob/master/images/IndiWiki_1.png" align="right" height="651" width="591">
 
 Die Indikatoren-Parameter sind essenziell für die Berechnung der Indikatoren für Buy, Sell und DCA
 
