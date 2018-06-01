@@ -2,7 +2,6 @@
 <br/>
 <br/>
 
-
 ### Get PTStratX for FREE
 * [PTStratX Free Edition](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Free-Edition)
 * [PRO vs FREE](https://github.com/ptstratx/ptstratx/wiki/PTStratX-PRO-vs-Free)
@@ -11,9 +10,6 @@
 * [Get PTStratX PRO](https://github.com/ptstratx/ptstratx/wiki/How-can-I-acquire-the-PRO-version-of-PTStratX%3F)
 * [PTStratX on TradingView](https://github.com/ptstratx/ptstratx/wiki/Short-introduction-for-PTStratX-on-TradingView)
 * [Trade on Binance](https://www.binance.com/?ref=29313875)
-
-
-
 
 ### Buy & Sell Strategies
 * [Buy](https://github.com/ptstratx/ptstratx/wiki/Buy-Strategy)
@@ -40,8 +36,8 @@
 * [Kurzanleitung / Deutsch](https://github.com/ptstratx/ptstratx/wiki/Kurzanleitung)
 
 ### Addon´s
-* [PTStratX Chrome Extension](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Chrome-Extension)
 * [PTStratX Oscillator Addon](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Oscillator-Addon)
+* [PTStratX Chrome Extension](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Chrome-Extension)
 
 ### Changelog & RoadMap
 * [Changelog](https://github.com/ptstratx/ptstratx/wiki/Changelog)
