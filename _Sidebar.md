@@ -26,11 +26,7 @@
 
 ### Backtest & Plotting
 * [Backtest](https://github.com/ptstratx/ptstratx/wiki/Backtesting)
-* [Plotting](https://github.com/ptstratx/ptstratx/wiki/Plotting)
-
-### Debugging
-* [Setting Debug mode](https://github.com/ptstratx/ptstratx/wiki/Setting-Debug)
-* [Input Validation](https://github.com/ptstratx/ptstratx/wiki/Input-Validation)
+* [Plotting & Debugging](https://github.com/ptstratx/ptstratx/wiki/Plotting)
 
 ### HowTo´s
 * [Kurzanleitung / Deutsch](https://github.com/ptstratx/ptstratx/wiki/Kurzanleitung)
