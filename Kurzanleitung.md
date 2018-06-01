@@ -189,7 +189,11 @@ Show Buystrat ALL, Show DCA Buystrat ALL und Show SellStrat ALL werden alle nur 
 Sie visualisieren den Zeitpunkt, wenn alle Buy-/DCA-/SellStrats true sind, durch die Darstellung von einem Balken. Dabei wird Buy als grüner, DCA als orangener und Sell als roter Balken dargestellt.<br/>
 Die Visualisierung ignoriert einen aktiven SOM Modus.
 
-Durch Show Trailing Debug Informations werden weitere Informationen zum Trailing dargestellt, wie z.B. der Trailing Startpreis
+Durch Show Trailing Debug Informations werden weitere Informationen zum Trailing dargestellt, wie z.B. der Trailing Startpreis.
+
+Die SOM Trigger werden im Chart als Buchstaben dargestellt, wenn gerade SOM aktiv ist.
+Dabei wird der min/max_change Trigger durch ein M, der dca_min/max_change Trigger durch ein MD, der Drop Trigger durch ein D und der Rise Trigger durch R visualisiert.<br/>
+Die Buchstaben vom (DCA)max_change Trigger und vom Rise Trigger befinden sich über den Candles und vom (DCA)min_change Trigger und vom Drop Trigger unter den Candles
 
 ***
 
