@@ -11,9 +11,9 @@ Mit unserem Script ist es ein leichtes, diese „beste“ Strategie zu finden, d
 	 	 	
 Man erkennt sofort, wie gut eine Strategie ist und über den Strategie Tester in TradigView auch, wie ertragreich diese gewesen wäre.
 
-Allgemeine Hinweise:
+**Allgemeine Hinweise:**
 
-Für bestmögliche Ergebnisse muss man die Candle Periode des Charts auf 1,3 oder 5 min benutzen da dies dem Trailing, Buy, DCA und Sell verhalten des Profit Trailer am genauesten folgt.
+Für bestmögliche Ergebnisse, **die am ehesten mit PT vergleichbar sind**, muss man die Candle Periode des Charts auf 1,3 oder 5 min benutzen da dies dem Trailing, Buy, DCA und Sell verhalten des Profit Trailer am genauesten folgt.
 
 Wenn man bei Null anfängt, empfehlen wir, zuerst eine höhere Diagrammperiode zu wählen, z.B. 30 min oder 1h, die ersten Einstellungen zu testen und dann die Periode wie oben beschrieben auf 1, 3 oder 5 min zu reduzieren und die Einstellungen zu verfeinern. 
 
@@ -64,7 +64,7 @@ Die Indikatoren-Parameter sind essenziell für die Berechnung der Indikatoren f�
 
 Wie die einzelnen Parameter einen Indikator ergeben, wird hier nicht weiter beschrieben. Bei Bedarf kann es im Internet / PT Wiki recherchiert werden.
 
-https://wiki.profittrailer.com/doku.php?id=indicators.properties
+[Indicator Settings](https://wiki.profittrailer.com/doku.php?id=indicators.properties)
 
 Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend. 
 
@@ -72,9 +72,6 @@ Ansonsten sind die Parameter mit ihren Beschreibungen selbsterklärend.
 Die Perioden der Indikatoren sollten immer größer sein als die Chart Periode.
 
 Zudem sind mit ProfitTrailer nur bestimmte, von der jeweiligen Börse vorgegebene Perioden möglich.
-
-<br/><br/><br/><br/>
-
 
 ***
 
@@ -84,9 +81,9 @@ Zudem sind mit ProfitTrailer nur bestimmte, von der jeweiligen Börse vorgegeben
 
 Mit den **S**ell **O**nly **M**ode Parametern kannst du verschiedene Trigger setzen um zukünftige Buys zu verhindern und dadurch das Risiko von Käufen während schlechten Marktphasen reduzieren.
 
-**Fields:**
+**Felder:**
 * DEFAULT_rebuy_timeout und DEFAULT_DCA_rebuy_timeout setzen das Timeout in Minuten für weiter Nachkäufe, nachdem ein Coin das letzte mal gekauft (DCA) oder verkauft wurde.
-* Weitere Erläuterungen zu dem rebuy_timeout und zu den weiteren Triggern kannst du dem Profit Trailer Wiki entnehmen<br/> [Sell Only Mode Settings](https://wiki.profittrailer.com/doku.php?id=pairs.properties#sell_only_mode_settings):
+* Weitere Erläuterungen zu dem rebuy_timeout und zu den weiteren Triggern kannst du dem Profit Trailer Wiki entnehmen [Sell Only Mode Settings](https://wiki.profittrailer.com/doku.php?id=pairs.properties#sell_only_mode_settings):
 
 ***
 
