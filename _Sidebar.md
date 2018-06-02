@@ -24,8 +24,8 @@
 ### Indicators
 * [Parameters](https://github.com/ptstratx/ptstratx/wiki/Indicator-Parameters)
 
-### Backtest & Plotting
-* [Backtest](https://github.com/ptstratx/ptstratx/wiki/Backtesting)
+### Backtesting & Plotting
+* [Backtesting](https://github.com/ptstratx/ptstratx/wiki/Backtesting)
 * [Plotting & Debugging](https://github.com/ptstratx/ptstratx/wiki/Plotting)
 
 ### HowTo´s
