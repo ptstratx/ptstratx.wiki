@@ -1,4 +1,4 @@
-the Oscillator add-on is an additional script for TradingView to visualize the oscillators RSI, MACD, StochRSI with different periods in a separate window. We offer a trial version (should be used in combination with the PTStratX Trial or PTStratX Free script) and the Pro version (only available for Pro user).
+The Oscillator add-on is an additional script for TradingView to visualize the oscillators RSI, MACD, StochRSI with different periods in a separate window. We offer a trial version (should be used in combination with the PTStratX Trial or PTStratX Free script) and the Pro version (only available for Pro user).
 
 To use the additional script, follow these steps:
 
@@ -12,11 +12,11 @@ To use the additional script, follow these steps:
 
 #### 3. Select the Oscillator and modify its settings
 
-**Please note:** The settings have to be changed separately from the main script and should be choosen accordingly.
+**Please note:** The settings have to be changed separately from the main script and should be chosen accordingly.
 
 ![](https://raw.githubusercontent.com/ptstratx/ptstratx/master/images/howto/how2_osci_addon_3.png)
 
-If you want to see the MACD and StochRSI at the same time, we recommend to add the Osciallator script twice in order so separate their charts in different windows.
+If you want to see the MACD and StochRSI at the same time, we recommend adding the Oscillator script twice in order to separate their charts in different windows.
 
 ***
 Next: [Chrome Extension](https://github.com/ptstratx/ptstratx/wiki/PTStratX-Chrome-Extension)
