@@ -3,7 +3,7 @@
 You can modify the parameters per indicator as you are used to here. Also, you can choose the period per indicator. For further explanation of the settings, please visit the Profit Trailer Wiki [Indicator Properties](https://wiki.profittrailer.com/doku.php?id=indicators.properties)
 
 **Please note:**
-* The indicator periods should be the same or greater than the chart period. In general, we recommend to choose 1min, 3min or 5min chart period and then 5min or higher settings for the indicators.
+* The indicator periods should be the same or longer than the chart period. In general, we recommend to choose 1min, 3min or 5min chart period and then 5min or longer settings for the indicators.
 * You cannot have different parameters for the same indicator when you use the indicator for different strategies.
 
 
