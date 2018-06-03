@@ -30,13 +30,18 @@ Depending on your TradingView subscription, the historical data is restricted, i
 
 ## Restrictions and important settings
 
-It is important to understand the fact, that the strategy tester of Tradingview only buys whole coins (e.g. 1 BTC and not 0.1BTC). Therefore, you have to set your _Initial Capital_ and _Order Size_ accordingly. You can modify these settings in the _Format_ window in the _Properties_ tab.
+It is important to understand the fact, that the strategy tester of TradingView only buys whole coins (e.g. 1 BTC and not 0.1BTC). Therefore, you have to set your _Initial Capital_ and _Order Size_ accordingly. You can modify these settings in the _Format_ window in the _Properties_ tab.
 
 ![](https://raw.githubusercontent.com/ptstratx/ptstratx/master/images/backtesting_strategy_tester2.png)
 
-We recommend that you set the ratio between _Initial Capital_ and _Order Size_ to buy at least 1000 contracts with the first buy. This is also very important for subsequent DCA buys (calculated bought price are more accurate, especially when using different DCA_buy_percentage values).
+We recommend that you set the ratio between _Initial Capital_ and _Order Size_ to buy at least 1000 contracts with the first buy. This is also very important for subsequent DCA buys, especially when using DCA_buy_percentage values other than 100%. With more contracts, the DCA_buy_percentage calculation works better. E.g.:
+* If you have 1 contract, DCA kicks in with a DCA_buy_percentage setting of 99, TV would calculate: 1 * 0.99 = 0.99, but would round it down to 0 (this is how TV works, we cannot change it). So no additional contract would be bought.
+* If you have 1000 contract, DCA kicks in with again a DCA_buy_percentage setting of 99, TV would calculate: 100 * 0.99 = 99. TV is able to buy 99 additional contracts for DCA.
 
-Make sure, not buy too many contracts initially, because Tradingview has problems with large numbers (from our experience, it is 10^12 or 10^15 contracts in total and results in an internal integer overflow of TV.
+Some more comments and hints:
+* Make sure, not to buy too many contracts initially, because Tradingview has problems with large numbers (from our experience, it is 10^12 or 10^15 contracts in total and results in an internal integer overflow of TV.
+* Especially for USDT markets, we recommend increasing the _Initial Capital_.
+* The _Initial Capital_ setting is not considered by TV for the DCA buys.
 
 ***
 Next: [Plotting](https://github.com/ptstratx/ptstratx/wiki/Plotting)
