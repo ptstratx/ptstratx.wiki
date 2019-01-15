@@ -1,3 +1,36 @@
+## v1.0.9
+
+### Added:
+- STOCHRSID, STOCHRSIK and STOCHRSICROSS, but not as accurate as our other indicators, we will work on that in the in the following updates
+- DCA Sell Value for GAIN Strategy
+- DCA_trailing_profit
+- value_limit for Sell strategies
+- trailing_profit_type and DCA_trailing_profit_type implemented
+### Changed:
+- code optimizations to reduce compilation time
+- set default paramGainSource to close
+
+***
+
+## v1.0.8
+
+### Added:
+- SOM_DCA_buy_trigger
+- GAIN/LOWBB/HIGHBB/EMAGAIN/SMAGAIN is triggered based on configurable prices (open, high, low, close)
+### Changed:
+- StopLoss is triggered based on the low price (not close of a candle)
+
+***
+
+## v1.0.7
+
+### Added:
+- DEFAULT_DCA_ENABLED
+### Fixed:
+- DEFAULT_DCA_ignore_sell_only_mode does not ignore the DCA_Rebuy timeout any more
+
+***
+
 ## v1.0.6
 
 ### Added:
